@@ -24,6 +24,7 @@ public class AddItemTest : MonoBehaviour
     private SyringeDragAndDrop SyringeScript;
     private SyringeWBloodDragAndDrop SyringeBloodScript;
     private HistologySlideDragAndDrop histoSlideScript;
+    private DirtDragAndDrop dirtScript;
 
     // Maps each picked-up world item to its two UI icons (Bar + Full)
     // Dictionaries can store multiple types of values as value pairs consisting of a key and a value instead of normal lists that only store one type of value. In this case, the key is the world item (GameObject) and the value is a list of its two UI icons (List<GameObject>).
@@ -33,6 +34,7 @@ public class AddItemTest : MonoBehaviour
     //Syringe stuff
     public GameObject SyrWBlood;
     public GameObject SyrAnim;
+    public GameObject SyrCam;
     public GameObject SyrBloodAnim;
     public GameObject BACRes;
     
@@ -44,6 +46,9 @@ public class AddItemTest : MonoBehaviour
     public GameObject gasChroma3;
 
     public GameObject histoPanel;
+    public GameObject dirtPanel;
+
+
 
 
     void Update()
@@ -104,6 +109,7 @@ public class AddItemTest : MonoBehaviour
                 LinkSyringeScript(barUI, item);
                 LinkSyringeBloodScript(barUI, item);
                 LinkHistoSlideScript(barUI, item);
+                LinkDirtScript(barUI, item);
                 wholeItems[item].Add(barUI);//adds newly instantiated barUI icon to list of spawned icons
             }
 
@@ -115,6 +121,7 @@ public class AddItemTest : MonoBehaviour
                 LinkSyringeScript(fullUI, item);
                 LinkSyringeBloodScript(fullUI, item);
                 LinkHistoSlideScript(fullUI, item);
+                LinkDirtScript(fullUI, item);
                 wholeItems[item].Add(fullUI);
             }
         }
@@ -177,7 +184,7 @@ public class AddItemTest : MonoBehaviour
             case "SlideBox":
 
             return itemImage3;
-            case "Test Cube 4": 
+            case "Petri": 
             return itemImage4;
             case "Test Cube 5": return itemImage5;
             case "Test Cube 6": return itemImage;
@@ -222,6 +229,14 @@ public class AddItemTest : MonoBehaviour
             histoSlideScript.Setup(this, worldItem);
         }
     }
+     void LinkDirtScript(GameObject uiObject, GameObject worldItem)//links the worldItem to uiObject
+    {
+        dirtScript = uiObject.GetComponent<DirtDragAndDrop>();
+        if (dirtScript != null)
+        {
+            dirtScript.Setup(this, worldItem);
+        }
+    }
 
 
 
@@ -264,14 +279,16 @@ private IEnumerator SyringeText()
 private IEnumerator SyringeRoutine()
 {
     Debug.Log("SyringeAnim started");
-    Instantiate(SyrAnim, new Vector3(18.95f, 24.72f, 55.15f), Quaternion.identity);
+    SyrCam.SetActive(true);
+    Instantiate(SyrAnim, new Vector3(24.25f, 49.09f, 36.9f), Quaternion.identity);
     
     // Use WaitForSecondsRealtime(delay) if your game ever sets Time.timeScale = 0
     yield return new WaitForSeconds(2);
-    
-    GameObject bloodSyr = Instantiate(SyrWBlood, new Vector3(21.8f, 18.77f, 52.2f), Quaternion.identity);
+    SyrCam.SetActive(false);
+    GameObject bloodSyr = Instantiate(SyrWBlood, new Vector3(26.21f, 41.64f, 32.84f), Quaternion.identity);
     bloodSyr.name = "Syringe With Blood";
     Debug.Log("SyringeWBlood Instantiated");
+    
 }
 
     public void PlaySyringeBloodSequence()
@@ -283,7 +300,7 @@ private IEnumerator SyringeBloodRoutine()
 {
     Debug.Log("Coroutine playing");
     StartCoroutine(GasChromaText());
-    Instantiate(SyrBloodAnim, new Vector3(-35.55f, 23.26f, 67.77f), Quaternion.identity);
+    Instantiate(SyrBloodAnim, new Vector3(63.389f,49.543f, 30.6451f), Quaternion.identity);
     Debug.Log("GasChroma anim play");
     // Use WaitForSecondsRealtime(delay) if your game ever sets Time.timeScale = 0
     yield return new WaitForSeconds(14);
@@ -297,4 +314,10 @@ private IEnumerator SyringeBloodRoutine()
     {
         histoPanel.SetActive(true);
     }
+
+     public void DirtPanel()
+    {
+        dirtPanel.SetActive(true);
+    }
+
 }
