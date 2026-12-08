@@ -10,8 +10,8 @@ public class ObjectPickUp : MonoBehaviour
 {
     public GameObject gameObj;
     public GameObject prefab;
-    public GameObject backBttn;
-    public UnityEvent OnClick = new UnityEvent();
+    //public GameObject backBttn;
+    //public UnityEvent OnClick = new UnityEvent();
     public GameObject placeholderChild;
     public GameObject Parent;
 
@@ -62,6 +62,7 @@ public class ObjectPickUp : MonoBehaviour
     {
        
             Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+            Debug.DrawRay(Camera.main.ScreenToWorldPoint(Input.mousePosition), Vector3.down * 10, Color.red, 10);
 
 
             if (Physics.Raycast(ray, out RaycastHit hit))
@@ -70,7 +71,7 @@ public class ObjectPickUp : MonoBehaviour
 
                 if (hitObject.CompareTag("Item Pick Up"))
                 {
-               
+                    Debug.Log("Inspect object picked up");
                     gameObj.GetComponent<Collider>().enabled = false;
                     gameObj.GetComponent<Renderer>().enabled = false;
                     child = Instantiate(prefab, placeholderChild.transform.position, Quaternion.identity, Parent.transform);

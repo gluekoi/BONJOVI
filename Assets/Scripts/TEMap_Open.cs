@@ -4,6 +4,9 @@ public class TEMap_Open : MonoBehaviour
 { 
     public GameObject targetPanel;
     public GameObject currentPanel;
+  
+
+    private bool objPickedUp = false;
 
     private void OnMouseDown()
     {
@@ -12,5 +15,8 @@ public class TEMap_Open : MonoBehaviour
 
         if (targetPanel != null)
             targetPanel.SetActive(true);
+            objPickedUp = true;
     }
+
+   
 }

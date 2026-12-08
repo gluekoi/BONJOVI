@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Inventory Item
   - Item Pick Up
+  - CanvasCamera
   layers:
   - Default
   - TransparentFX
