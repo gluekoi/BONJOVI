@@ -3,26 +3,51 @@ using System.Collections;
 
 public class TEBlacklightMan : MonoBehaviour
 {
-    public GameObject[] fingerprints;
+    public TEFingerPrint[] fingerprints;
+
     public float revealDelay = 5f;
 
-    private bool hasRevealed = false;
+    public bool shakingComplete = false;
+
+    private bool blacklightActivated = false;
+
+    public void CompleteShaking()
+    {
+        shakingComplete = true;
+
+        Debug.Log("Blacklight is now unlocked!");
+    }
 
     public void ActivateBlacklight()
     {
-        if(!hasRevealed)
+        if (!shakingComplete)
         {
-            StartCoroutine(RevealFingerprints());
+            Debug.Log("You must shake the object first!");
+            return;
         }
+
+        if (blacklightActivated)
+            return;
+
+        blacklightActivated = true;
+
+        StartCoroutine(RevealFingerprints());
     }
 
     private IEnumerator RevealFingerprints()
     {
-        hasRevealed = true;
+        Debug.Log("Blacklight activated. Waiting 5 seconds...");
+
         yield return new WaitForSeconds(revealDelay);
-        foreach(GameObject fingerprint in fingerprints)
+
+        foreach (TEFingerPrint fingerprint in fingerprints)
         {
-            fingerprint.GetComponent<Renderer>().enabled = true;
+            if (fingerprint != null)
+            {
+                fingerprint.ShowFingerprint();
+            }
         }
+
+        Debug.Log("Hidden fingerprints revealed!");
     }
 }

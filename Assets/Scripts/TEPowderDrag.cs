@@ -19,6 +19,8 @@ public class TEPowderDrag : MonoBehaviour
 
     public GameObject secondDialogueCanvas;
 
+    public TEBlacklightMan blacklightMan;
+
     public void EnableDragging()
     {
         canDrag = true;
@@ -82,6 +84,11 @@ public class TEPowderDrag : MonoBehaviour
     private void Disappear()
     {
         Debug.Log("Object has been shaken enough!");
+
+        if(blacklightMan != null)
+        {
+            blacklightMan.CompleteShaking();
+        }
         secondDialogueCanvas.SetActive(true);
         gameObject.SetActive(false);
     }
