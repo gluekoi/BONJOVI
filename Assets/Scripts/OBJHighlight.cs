@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 public class OBJHighlight : MonoBehaviour
 {
-    public Camera playerCamera;
+    public Transform raycastOrigin;
     public float rayDistance = 100f;
     public InteractionManager manager;
 
@@ -22,10 +22,9 @@ public class OBJHighlight : MonoBehaviour
 
     void Update()
     {
-        if (playerCamera == null) return;
+        if(raycastOrigin == null) return;
 
-        Ray ray = playerCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0f));
-
+        Ray ray = new Ray(raycastOrigin.position, raycastOrigin.forward);
         Debug.DrawRay(ray.origin, ray.direction * rayDistance, Color.red);
 
         RaycastHit hit;
@@ -53,10 +52,14 @@ public class OBJHighlight : MonoBehaviour
         
         if (gunIsActive && currentTarget != null && Input.GetMouseButtonDown(0))
         {
-            if (manager != null)
-            {
-                manager.ShowInformation(currentTarget.message);
-            }
+           if(manager != null)
+           {
+            manager.ShowInformation("28°C");
+           }
+           else
+           {
+            Debug.LogError("Interaction Manager is not assigned");
+           }
         }
     }
 
