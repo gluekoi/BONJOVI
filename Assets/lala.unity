@@ -226,7 +226,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -363,7 +363,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -675,6 +675,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -899,7 +900,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1234,6 +1235,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -1491,7 +1493,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2034,9 +2036,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 246005870}
-  message: 'You correctly deduced that John Doe died                                                    
-    at 2:30 AM                                                at the Black Dirt Bar                                
-    because of Anaphylaxis in response to an allergic reaction '
+  message: 'You correctly deduced that John Doe died                                                     at 2:30 AM                                                at the Black Dirt Bar                                 because of Anaphylaxis in response to an allergic reaction '
   typingSpeed: 0.02
 --- !u!114 &246005870
 MonoBehaviour:
@@ -2058,9 +2058,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'You correctly deduced that John Doe died                                                    
-    at 2:30 AM                                                at the Black Dirt Bar                                
-    because of Anaphylaxis in response to an allergic reaction
+  m_text: 'You correctly deduced that John Doe died                                                     at 2:30 AM                                                at the Black Dirt Bar                                 because of Anaphylaxis in response to an allergic reaction
 
 '
   m_isRightToLeft: 0
@@ -2112,7 +2110,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2549,7 +2547,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2686,7 +2684,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2767,8 +2765,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 328300292}
-  message: Here you can see the blood pooling pattern on John Does skin, click around
-    other parts of the body to inspect his state.
+  message: Here you can see the blood pooling pattern on John Does skin, click around other parts of the body to inspect his state.
   typingSpeed: 0.02
 --- !u!114 &328300292
 MonoBehaviour:
@@ -2790,8 +2787,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Here you can see the blood pooling pattern on John Does skin, click around
-    other parts of the body to inspect his state.
+  m_text: Here you can see the blood pooling pattern on John Does skin, click around other parts of the body to inspect his state.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -2841,7 +2837,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2978,7 +2974,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3008,6 +3004,55 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 341355739}
   m_CullTransparentMesh: 1
+--- !u!1 &347907919
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 347907920}
+  - component: {fileID: 347907921}
+  m_Layer: 0
+  m_Name: InspectionSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &347907920
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 347907919}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &347907921
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 347907919}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dc9a458b2c0cd04f803e96992189fbe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InspectionController
+  originalObject: {fileID: 0}
+  inspectionCamera: {fileID: 1722400995}
+  backButton: {fileID: 4048365666803154164}
+  raycastScript: {fileID: 0}
+  infoText: {fileID: 2332296100916904654}
 --- !u!1 &445212624
 GameObject:
   m_ObjectHideFlags: 0
@@ -3244,7 +3289,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3841,7 +3886,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3928,8 +3973,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You were able to find all the correct answers about our John Doe in time
-    to take your lunch break!
+  m_text: You were able to find all the correct answers about our John Doe in time to take your lunch break!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -3979,7 +4023,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -4277,7 +4321,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -4414,7 +4458,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -4668,7 +4712,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &698168325
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4749,6 +4793,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -5090,7 +5135,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5227,7 +5272,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5364,7 +5409,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5394,96 +5439,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 828318822}
   m_CullTransparentMesh: 1
---- !u!1 &868062431
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 868062432}
-  - component: {fileID: 868062434}
-  - component: {fileID: 868062433}
-  m_Layer: 0
-  m_Name: default
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &868062432
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 868062431}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
-  m_LocalPosition: {x: -10.1, y: 0, z: -5.85}
-  m_LocalScale: {x: 2, y: 2, z: 2}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1865514513}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 90}
---- !u!23 &868062433
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 868062431}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: e0f12ec7f3ad99a4bae20f2f4f67cf21, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &868062434
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 868062431}
-  m_Mesh: {fileID: -2432090755550338912, guid: a1844b6cf9f8b9042aba5bb31575f909, type: 3}
 --- !u!1 &885173364
 GameObject:
   m_ObjectHideFlags: 0
@@ -5720,7 +5675,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6182,7 +6137,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6391,7 +6346,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6810,7 +6765,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -7745,8 +7700,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 1297541665}
-  message: Click Check for Rigor Mortis to see the state of rigidity in John Does
-    limbs. Click around other parts of the body to inspect his state.
+  message: Click Check for Rigor Mortis to see the state of rigidity in John Does limbs. Click around other parts of the body to inspect his state.
   typingSpeed: 0.02
 --- !u!114 &1297541665
 MonoBehaviour:
@@ -7768,8 +7722,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Click Check for Rigor Mortis to see the state of rigidity in John Does
-    limbs.
+  m_text: 'Click Check for Rigor Mortis to see the state of rigidity in John Does limbs.
 
     Click around other parts of the body to inspect his state.'
   m_isRightToLeft: 0
@@ -7821,7 +7774,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -7990,7 +7943,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -8208,8 +8161,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 1431038572}
-  message: Here you can see a gunshot wound John Doe suffered on his foot. Click
-    around other parts of the body to inspect his state.
+  message: Here you can see a gunshot wound John Doe suffered on his foot. Click around other parts of the body to inspect his state.
   typingSpeed: 0.02
 --- !u!114 &1431038572
 MonoBehaviour:
@@ -8233,8 +8185,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Here you can see a gunshot wound John Doe suffered on his foot.
 
-    Click
-    around other parts of the body to inspect his state.'
+    Click around other parts of the body to inspect his state.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -8284,7 +8235,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -9044,7 +8995,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -9585,7 +9536,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -9949,7 +9900,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -10170,6 +10121,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -10282,7 +10234,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -10534,7 +10486,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -10671,7 +10623,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -11061,39 +11013,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1864495233}
   m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
---- !u!1 &1865514511
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1865514513}
-  m_Layer: 0
-  m_Name: Temp Gun Child
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!4 &1865514513
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1865514511}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.4923596, y: -0.42567033, z: -0.4710997, w: 0.59535867}
-  m_LocalPosition: {x: 5.04, y: 0.6, z: 18.01}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 868062432}
-  - {fileID: 2141018387}
-  m_Father: {fileID: 634259367684456428}
-  m_LocalEulerAnglesHint: {x: -99.131, y: 164.297, z: -243.305}
 --- !u!1 &1887050297
 GameObject:
   m_ObjectHideFlags: 0
@@ -11394,7 +11313,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -11531,7 +11450,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -12121,7 +12040,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -12623,37 +12542,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2131258734}
   m_CullTransparentMesh: 1
---- !u!1 &2141018386
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2141018387}
-  m_Layer: 0
-  m_Name: raycastorigin
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2141018387
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2141018386}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.000000029802315, y: 0.7147568, z: -0.00000018626447, w: 0.69937307}
-  m_LocalPosition: {x: -8.39, y: 0.14, z: -4.59}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1865514513}
-  m_LocalEulerAnglesHint: {x: 0, y: 91.247, z: 0}
 --- !u!1 &2130482292671776
 GameObject:
   m_ObjectHideFlags: 0
@@ -13035,8 +12923,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "                                                                                                    
-    \nOpen the guide book to figure out what is wrong with this section of tissue"
+  m_text: "                                                                                                     \nOpen the guide book to figure out what is wrong with this section of tissue"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -13086,7 +12973,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -13261,6 +13148,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -13962,9 +13850,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 4587016962735468413}
-  message: This soil sample was collected at the "best friend's" house. This sample
-    does not look like it matches the sample found on the victim. Go back to explore
-    the rest of the samples!
+  message: This soil sample was collected at the "best friend's" house. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   typingSpeed: 0.05
 --- !u!224 &208326043074466253
 RectTransform:
@@ -14373,9 +14259,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Now to find out more about this tissue, you can try applying a couple
-    stains. Open the guide book to find out more about stains and what each one does.
-    \n"
+  m_text: "Now to find out more about this tissue, you can try applying a couple stains. Open the guide book to find out more about stains and what each one does. \n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -14425,7 +14309,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -14579,7 +14463,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -15368,22 +15252,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!1 &451308317117191992
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2704750713870574176}
-  m_Layer: 0
-  m_Name: InteractionManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
 --- !u!23 &453560469827979678
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -15638,7 +15506,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -15976,22 +15844,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -90, y: 0, z: -88.571}
---- !u!4 &543450651836708959
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132147831153381}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0.55048203, y: -0.045583658, z: -0.83075833, w: -0.068792395}
-  m_LocalPosition: {x: 65.29, y: 45.35, z: 78.03}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1151388028294613255}
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 67.059, z: -189.467}
 --- !u!4 &543450651846047603
 Transform:
   m_ObjectHideFlags: 0
@@ -16551,7 +16403,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -16676,55 +16528,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1635199226154344383}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &583214144196316802
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6253515007704902429}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 53976aafd03aeab43a1edb00bf3e9007, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!222 &599460363988652009
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -16858,7 +16661,6 @@ Transform:
   m_Children:
   - {fileID: 285938000}
   - {fileID: 84559304}
-  - {fileID: 1865514513}
   m_Father: {fileID: 1722400996}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!224 &635490407380469011
@@ -16914,6 +16716,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -17056,31 +16859,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 2990299775182009269}
-  message: "A body has been discovered in your small town.                           
-    Unfortunately, all the evidence from this body has disappeared. As the medical
-    examiner, it is up to you to determine the approximate time, location, and cause
-    of death for this John Doe.                                                                
-    Several suspects close to the deceased have been detained:  the local bartender,
-    the suspect\u2019s girlfriend, and the suspect\u2019s best friend.                                                   
-    Use the medical instruments and reference information to learn more about the
-    body. You can unlock more clues about the body by making correct choices.   Utilize
-    the information you gather to determine either the  innocence or guilt of the
-    detained suspects.                                                                                  
-    If you\u2019ve answered correctly, you will be able to ESCAPE THE MORGUE!"
+  message: "A body has been discovered in your small town.                            Unfortunately, all the evidence from this body has disappeared. As the medical examiner, it is up to you to determine the approximate time, location, and cause of death for this John Doe.                                                                 Several suspects close to the deceased have been detained:  the local bartender, the suspect\u2019s girlfriend, and the suspect\u2019s best friend.                                                    Use the medical instruments and reference information to learn more about the body. You can unlock more clues about the body by making correct choices.   Utilize the information you gather to determine either the  innocence or guilt of the detained suspects.                                                                                   If you\u2019ve answered correctly, you will be able to ESCAPE THE MORGUE!"
   typingSpeed: 0.009
---- !u!114 &681515446233987754
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8142560702170999781}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ab9e7e7ed944994489938d22f0afafea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ClickToInspect
-  manager: {fileID: 0}
 --- !u!224 &684755178521741717
 RectTransform:
   m_ObjectHideFlags: 0
@@ -17433,11 +17213,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 1449943847395104195}
-  message: "The best friend was NOT responsible for John Doe\u2019s death.                                  
-    He was released shortly after his trial but was left traumatized from the ordeal.                                  
-    He has fallen into a deep depression and has been unable to maintain a job or
-    engage with friends.                     Your poor judgement has robbed him his
-    stability and joy."
+  message: "The best friend was NOT responsible for John Doe\u2019s death.                                   He was released shortly after his trial but was left traumatized from the ordeal.                                   He has fallen into a deep depression and has been unable to maintain a job or engage with friends.                     Your poor judgement has robbed him his stability and joy."
   typingSpeed: 0.02
 --- !u!23 &719528399161966292
 MeshRenderer:
@@ -17577,7 +17353,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -17996,7 +17772,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -18241,7 +18017,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -18568,98 +18344,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!1 &919132147831153381
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 543450651836708959}
-  - component: {fileID: 919132147831153382}
-  - component: {fileID: 919132147831153383}
-  - component: {fileID: 919132147831153384}
-  - component: {fileID: 919132147831153385}
-  m_Layer: 0
-  m_Name: Temp Gun
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!114 &919132147831153382
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132147831153381}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e3bf4d989110c064fade274f3f9c06fb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TEObject_switch
-  objectToShow: {fileID: 1865514511}
-  objectToHide: {fileID: 919132147831153381}
-  backButton: {fileID: 4048365666803154164}
-  blacklightMan: {fileID: 5536685376112594806}
---- !u!64 &919132147831153383
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132147831153381}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 0}
---- !u!65 &919132147831153384
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132147831153381}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 3.6157506, y: 1, z: 4.403992}
-  m_Center: {x: -10.0510435, y: -0.00012637321, z: -5.626957}
---- !u!114 &919132147831153385
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 919132147831153381}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ab9e7e7ed944994489938d22f0afafea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ClickToInspect
-  manager: {fileID: 0}
 --- !u!1 &919132148511825164
 GameObject:
   m_ObjectHideFlags: 0
@@ -18765,7 +18449,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -19546,7 +19230,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -19586,6 +19270,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -20145,55 +19830,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!23 &1124986728213290951
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1954185398703758147}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 53976aafd03aeab43a1edb00bf3e9007, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &1126368561704083900
 GameObject:
   m_ObjectHideFlags: 0
@@ -20280,7 +19916,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -20396,21 +20032,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8450648558646273351}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &1151388028294613255
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8164078559560555068}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.5, y: 0.5, z: 0.5, w: 0.5}
-  m_LocalPosition: {x: -10.1, y: 0, z: -5.85}
-  m_LocalScale: {x: 2, y: 2, z: 2}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 543450651836708959}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 90}
 --- !u!114 &1154331690200880519
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -20689,7 +20310,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -21725,7 +21346,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -22260,11 +21881,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "The best friend was NOT responsible for John Doe\u2019s death.                                  
-    He was released shortly after his trial but was left traumatized from the ordeal.                                  
-    He has fallen into a deep depression and has been unable to maintain a job or
-    engage with friends.                     Your poor judgement has robbed him his
-    stability and joy."
+  m_text: "The best friend was NOT responsible for John Doe\u2019s death.                                   He was released shortly after his trial but was left traumatized from the ordeal.                                   He has fallen into a deep depression and has been unable to maintain a job or engage with friends.                     Your poor judgement has robbed him his stability and joy."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -22314,7 +21931,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -22569,6 +22186,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -23885,55 +23503,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1576885797202568412}
   m_CullTransparentMesh: 1
---- !u!23 &1587545475779810521
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8164078559560555068}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: e0f12ec7f3ad99a4bae20f2f4f67cf21, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &1589990855537002472
 GameObject:
   m_ObjectHideFlags: 0
@@ -24026,6 +23595,8 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!114 &1594852205174866108
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -24137,8 +23708,7 @@ MonoBehaviour:
   m_text: 'IgE Stain:
 
 
-    Wowee, those antibodies were definitely hard at work!
-    Must have been in reaction to something.
+    Wowee, those antibodies were definitely hard at work! Must have been in reaction to something.
 
 '
   m_isRightToLeft: 0
@@ -24190,7 +23760,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -24465,6 +24035,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -24694,7 +24265,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -24995,7 +24566,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -25332,7 +24903,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -25625,10 +25196,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 4729131210582423222}
-  message: "The bartender was NOT responsible for John Doe\u2019s death.                        
-    Although he was found innocent at the trial, his reputation in town has not recovered.                     
-    Due to a lack of patrons, he has been unable to pay the lease and has lost the
-    bar.          Your poor judgement has robbed him his livelihood and joy."
+  message: "The bartender was NOT responsible for John Doe\u2019s death.                         Although he was found innocent at the trial, his reputation in town has not recovered.                      Due to a lack of patrons, he has been unable to pay the lease and has lost the bar.          Your poor judgement has robbed him his livelihood and joy."
   typingSpeed: 0.02
 --- !u!222 &1823637485094375141
 CanvasRenderer:
@@ -25812,7 +25380,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -26080,7 +25648,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -26164,9 +25732,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 919132147831153382}
-        m_TargetAssemblyTypeName: TEObject_switch, Assembly-CSharp
-        m_MethodName: GoBack
+      - m_Target: {fileID: 347907921}
+        m_TargetAssemblyTypeName: InspectionController, Assembly-CSharp
+        m_MethodName: ExitInspection
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -26268,21 +25836,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1890960710418314761
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6253515007704902429}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: -0.59, y: -0.03, z: -0}
-  m_LocalScale: {x: 0.6025393, y: 0.2528477, z: 0.54627}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3627438695372916775}
-  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 90}
 --- !u!1 &1895386468942130637
 GameObject:
   m_ObjectHideFlags: 0
@@ -26464,14 +26017,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!33 &1915886623606397164
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6253515007704902429}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &1916840105189994905
 GameObject:
   m_ObjectHideFlags: 0
@@ -26724,25 +26269,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 6548879496362871204}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1954185398703758147
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 3627438695372916775}
-  - component: {fileID: 8350365982042933113}
-  - component: {fileID: 1124986728213290951}
-  - component: {fileID: 4030015693610875067}
-  m_Layer: 0
-  m_Name: gun
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
 --- !u!224 &1957572530254548088
 RectTransform:
   m_ObjectHideFlags: 0
@@ -27784,15 +27310,12 @@ Transform:
   m_Children:
   - {fileID: 7529203836632865011}
   - {fileID: 5474896655075775022}
-  - {fileID: 6223389268423827581}
-  - {fileID: 3627438695372916775}
   - {fileID: 5577280844153818541}
   - {fileID: 9097680525450871416}
   - {fileID: 2174866613750787846}
   - {fileID: 9222125967276756694}
   - {fileID: 4050662817196980654}
   - {fileID: 4990204980668186336}
-  - {fileID: 2704750713870574176}
   - {fileID: 1496451851312580692}
   - {fileID: 8839406614511512508}
   - {fileID: 1962483377783733589}
@@ -27906,9 +27429,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 5003546706204434465}
-  message: Hmmm.... This soil sample was collected at the Black Dirt Bar. This sample
-    appears to be the same as the one taken from the victim's finger nails. Keep
-    this in mind...
+  message: Hmmm.... This soil sample was collected at the Black Dirt Bar. This sample appears to be the same as the one taken from the victim's finger nails. Keep this in mind...
   typingSpeed: 0.05
 --- !u!224 &2111264204030691249
 RectTransform:
@@ -27947,6 +27468,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -28201,7 +27723,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -28507,9 +28029,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 2505813844229720108}
-  message: Hmmm.... This soil sample was collected at the "girlfriend's" house. This
-    sample appears to be the same as the one taken from the victim's finger nails.
-    Keep this in mind...
+  message: Hmmm.... This soil sample was collected at the "girlfriend's" house. This sample appears to be the same as the one taken from the victim's finger nails. Keep this in mind...
   typingSpeed: 0.05
 --- !u!224 &2245486000844477973
 RectTransform:
@@ -28725,22 +28245,6 @@ MonoBehaviour:
   blendDistance: 0
   weight: 1
   sharedProfile: {fileID: 11400000, guid: 10fc4df2da32a41aaa32d77bc913491c, type: 2}
---- !u!114 &2307308910008249820
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8142560702170999781}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e3bf4d989110c064fade274f3f9c06fb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TEObject_switch
-  objectToShow: {fileID: 0}
-  objectToHide: {fileID: 8142560702170999781}
-  backButton: {fileID: 4048365666803154164}
-  blacklightMan: {fileID: 5536685376112594806}
 --- !u!1 &2317861196522205796
 GameObject:
   m_ObjectHideFlags: 0
@@ -28956,7 +28460,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -29274,27 +28778,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 8528922339344406995}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &2409388993719576294
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6304928915319036884}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &2415281099805401562
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29596,9 +29079,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Hmmm.... This soil sample was collected at the "girlfriend's" house. This
-    sample appears to be the same as the one taken from the victim's finger nails.
-    Keep this in mind...
+  m_text: Hmmm.... This soil sample was collected at the "girlfriend's" house. This sample appears to be the same as the one taken from the victim's finger nails. Keep this in mind...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -29648,7 +29129,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -30158,7 +29639,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5739407249726521449}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 2
@@ -30210,7 +29691,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -30233,6 +29714,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -30706,7 +30188,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -30728,21 +30210,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!4 &2704750713870574176
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 451308317117191992}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.7071068, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: -38.6, y: 9.7901, z: 19.2}
-  m_LocalScale: {x: 71.14214, y: 17.878601, z: 12.587075}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2072111576996482662}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!23 &2710976918987228909
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -31319,14 +30786,6 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!33 &2823090747710992461
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8164078559560555068}
-  m_Mesh: {fileID: -2432090755550338912, guid: a1844b6cf9f8b9042aba5bb31575f909, type: 3}
 --- !u!1 &2831041243949882000
 GameObject:
   m_ObjectHideFlags: 0
@@ -31540,9 +30999,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 6209244686432005265}
-  message: This soil sample was collected at the local grocery store. This sample
-    does not look like it matches the sample found on the victim. Go back to explore
-    the rest of the samples!
+  message: This soil sample was collected at the local grocery store. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   typingSpeed: 0.05
 --- !u!4 &2908113680745025569
 Transform:
@@ -31709,8 +31166,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You've completed enough tasks to be able to figure out How the Victim died.
-    Input the correct answer on the door to leave!
+  m_text: You've completed enough tasks to be able to figure out How the Victim died. Input the correct answer on the door to leave!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -31760,7 +31216,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -31952,17 +31408,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A body has been discovered in your small town.                           
-    Unfortunately, all the evidence from this body has disappeared. As the medical
-    examiner, it is up to you to determine the approximate time, location, and cause
-    of death for this John Doe.                                                              
-    Several suspects close to the deceased have been detained:  the local bartender,
-    the suspect\u2019s girlfriend, and the suspect\u2019s best friend.                                                 
-    Use the medical instruments and reference information to learn more about the
-    body. You can unlock more clues about the body by making correct choices.   Utilize
-    the information you gather to determine either the  innocence or guilt of the
-    detained suspects.                                                                            
-    If you\u2019ve answered correctly, you will be able to ESCAPE THE MORGUE!"
+  m_text: "A body has been discovered in your small town.                            Unfortunately, all the evidence from this body has disappeared. As the medical examiner, it is up to you to determine the approximate time, location, and cause of death for this John Doe.                                                               Several suspects close to the deceased have been detained:  the local bartender, the suspect\u2019s girlfriend, and the suspect\u2019s best friend.                                                  Use the medical instruments and reference information to learn more about the body. You can unlock more clues about the body by making correct choices.   Utilize the information you gather to determine either the  innocence or guilt of the detained suspects.                                                                             If you\u2019ve answered correctly, you will be able to ESCAPE THE MORGUE!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -32012,7 +31458,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -32113,6 +31559,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -33191,10 +32638,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 3971394411417895567}
-  message: "Anaphylactic shock WAS responsible for John Doe\u2019s death.         
-    Due to his inebriated state, he forgot the check the packaging label for a nut
-    allergy label.  The girlfriend, best friend, and bartender have all been released. 
-    You may leave the morgue."
+  message: "Anaphylactic shock WAS responsible for John Doe\u2019s death.          Due to his inebriated state, he forgot the check the packaging label for a nut allergy label.  The girlfriend, best friend, and bartender have all been released.  You may leave the morgue."
   typingSpeed: 0.03
 --- !u!64 &3283082363454219618
 MeshCollider:
@@ -33616,7 +33060,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -34017,7 +33461,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -34485,7 +33929,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -35098,7 +34542,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!1 &3554556215357410979
 GameObject:
   m_ObjectHideFlags: 0
@@ -35370,23 +34814,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!4 &3627438695372916775
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1954185398703758147}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.50433505, y: 0.49416408, z: -0.5273545, w: 0.4725942}
-  m_LocalPosition: {x: 104.07831, y: 25.376, z: -12.836575}
-  m_LocalScale: {x: 3.2032814, y: 1.4826778, z: 1.4473014}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 4632140347840799059}
-  - {fileID: 1890960710418314761}
-  m_Father: {fileID: 2072111576996482662}
-  m_LocalEulerAnglesHint: {x: 93.721985, y: 92.557, z: 0.0010070801}
 --- !u!114 &3630831276532641803
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35931,8 +35358,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 257092887886162992}
-  message: 'Now to find out more about this tissue, you can try applying a couple
-    stains. Open the guide book to find out more about stains and what each one does.  '
+  message: 'Now to find out more about this tissue, you can try applying a couple stains. Open the guide book to find out more about stains and what each one does.  '
   typingSpeed: 0.02
 --- !u!33 &3732228691168484114
 MeshFilter:
@@ -36392,7 +35818,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -37176,8 +36602,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The gas chromatograph then measures the contents of the different gases
-    within the sample
+  m_text: The gas chromatograph then measures the contents of the different gases within the sample
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -37227,7 +36652,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -37789,7 +37214,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -37960,7 +37385,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -38069,7 +37494,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -38241,27 +37666,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!65 &4030015693610875067
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1954185398703758147}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!4 &4036850441496014607
 Transform:
   m_ObjectHideFlags: 0
@@ -38619,7 +38023,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &4086476877045423984
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -39425,9 +38829,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You have collected a soil sample from the victim's finger nails. Compare
-    the sample to the one's already collected in the data log. Help find the location
-    of the crime scene!
+  m_text: You have collected a soil sample from the victim's finger nails. Compare the sample to the one's already collected in the data log. Help find the location of the crime scene!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -39477,7 +38879,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -40631,8 +40033,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You have selected the dusting powder. Shake the item to dust the objects 
-    in the room.
+  m_text: You have selected the dusting powder. Shake the item to dust the objects  in the room.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -40682,7 +40083,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -40764,6 +40165,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -40809,14 +40211,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 111798529113534379}
   m_Mesh: {fileID: -6564086670116265437, guid: 2b52068a1b765e442bdaca3ad963cc22, type: 3}
---- !u!33 &4360209383518349048
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8142560702170999781}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &4365883962328241946
 GameObject:
   m_ObjectHideFlags: 0
@@ -40960,8 +40354,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 4996436970830977153}
-  message: You can use this syringe to collect a sample of blood to use in the Gas
-    Chromatography Machine
+  message: You can use this syringe to collect a sample of blood to use in the Gas Chromatography Machine
   typingSpeed: 0.01
 --- !u!223 &4375848653370709333
 Canvas:
@@ -40981,6 +40374,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -41283,6 +40677,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -41309,9 +40704,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 4143267538704132972}
-  message: You have collected a soil sample from the victim's finger nails. Compare
-    the sample to the one's already collected in the data log. Help find the location
-    of the crime scene!
+  message: You have collected a soil sample from the victim's finger nails. Compare the sample to the one's already collected in the data log. Help find the location of the crime scene!
   typingSpeed: 0.05
 --- !u!222 &4425631351506798362
 CanvasRenderer:
@@ -41431,7 +40824,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -41618,7 +41011,7 @@ GameObject:
   - component: {fileID: 3941846760902757432}
   - component: {fileID: 3723332977124267394}
   m_Layer: 5
-  m_Name: Start_Canvas
+  m_Name: CLOCK
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -41634,6 +41027,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8884497821605859827}
   - component: {fileID: 9168236295138188485}
+  - component: {fileID: 9168236295138188486}
   m_Layer: 0
   m_Name: HumanMale_Character
   m_TagString: Untagged
@@ -41722,9 +41116,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 6598775064015179540}
-  message: This soil sample was collected at Johnson Park. This sample does not look
-    like it matches the sample found on the victim. Go back to explore the rest of
-    the samples!
+  message: This soil sample was collected at Johnson Park. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   typingSpeed: 0.05
 --- !u!114 &4506301884731370111
 MonoBehaviour:
@@ -42068,8 +41460,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 6587068865291026974}
-  message: 'This fingerprint looks like it matches one of our suspects! This fingerprint
-    belongs to the victim''s girlfriend. '
+  message: 'This fingerprint looks like it matches one of our suspects! This fingerprint belongs to the victim''s girlfriend. '
   typingSpeed: 0.05
 --- !u!224 &4543489034327942608
 RectTransform:
@@ -42196,7 +41587,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -42288,9 +41679,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This soil sample was collected at the "best friend's" house. This sample
-    does not look like it matches the sample found on the victim. Go back to explore
-    the rest of the samples!
+  m_text: This soil sample was collected at the "best friend's" house. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -42340,7 +41729,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -42638,9 +42027,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Before placing a blood sample to be measured in the gas chromatograph,
-    they have to be prepared. The sample is usually heated to separate volatile gases
-    like ethanol from the blood. '
+  m_text: 'Before placing a blood sample to be measured in the gas chromatograph, they have to be prepared. The sample is usually heated to separate volatile gases like ethanol from the blood. '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -42690,7 +42077,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -42712,21 +42099,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!4 &4632140347840799059
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6232800386545859737}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 0.265, y: -0.67, z: -0}
-  m_LocalScale: {x: 1.1030064, y: 0.4628621, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3627438695372916775}
-  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 90}
 --- !u!4 &4647359341873676781
 Transform:
   m_ObjectHideFlags: 0
@@ -42812,7 +42184,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -42904,7 +42276,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -43281,7 +42653,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -43420,10 +42792,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "The bartender was NOT responsible for John Doe\u2019s death.                        
-    Although he was found innocent at the trial, his reputation in town has not recovered.                     
-    Due to a lack of patrons, he has been unable to pay the lease and has lost the
-    bar.          Your poor judgement has robbed him his livelihood and joy."
+  m_text: "The bartender was NOT responsible for John Doe\u2019s death.                         Although he was found innocent at the trial, his reputation in town has not recovered.                      Due to a lack of patrons, he has been unable to pay the lease and has lost the bar.          Your poor judgement has robbed him his livelihood and joy."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -43473,7 +42842,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -43531,9 +42900,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 4625568321448662520}
-  message: 'Before placing a blood sample to be measured in the gas chromatograph,
-    they have to be prepared. The sample is usually heated to separate volatile gases
-    like ethanol from the blood. '
+  message: 'Before placing a blood sample to be measured in the gas chromatograph, they have to be prepared. The sample is usually heated to separate volatile gases like ethanol from the blood. '
   typingSpeed: 0.01
 --- !u!224 &4738153581504967539
 RectTransform:
@@ -43660,7 +43027,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -43719,9 +43086,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "You're looking at a section of tissue under the microscope collected from
-    the victim that shows both his esophagus and trachea. His esophagus is the hole
-    appearing above, and his trachea is the one below. \n"
+  m_text: "You're looking at a section of tissue under the microscope collected from the victim that shows both his esophagus and trachea. His esophagus is the hole appearing above, and his trachea is the one below. \n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -43771,7 +43136,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -44015,8 +43380,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 1852971009837159784}
-  message: '                                                                                                                                                                                               
-    Click each stain to apply it on the slide, and click done to exit the microscope'
+  message: '                                                                                                                                                                                                Click each stain to apply it on the slide, and click done to exit the microscope'
   typingSpeed: 0.02
 --- !u!224 &4795237041235997644
 RectTransform:
@@ -44375,7 +43739,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!137 &4873988110184175135
 SkinnedMeshRenderer:
   m_ObjectHideFlags: 0
@@ -44987,7 +44351,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -45178,8 +44542,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "You can use this syringe to collect a sample of blood to use in the Gas
-    Chromatography Machine \r\n"
+  m_text: "You can use this syringe to collect a sample of blood to use in the Gas Chromatography Machine \r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -45229,7 +44592,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -45289,9 +44652,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Hmmm.... This soil sample was collected at the Black Dirt Bar. This sample
-    appears to be the same as the one taken from the victim's finger nails. Keep
-    this in mind...
+  m_text: Hmmm.... This soil sample was collected at the Black Dirt Bar. This sample appears to be the same as the one taken from the victim's finger nails. Keep this in mind...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -45341,7 +44702,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -45724,6 +45085,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -46452,10 +45814,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "The girlfriend was NOT responsible for John Doe\u2019s death.                              
-    The American justice system is flawed so she will spend decades of her life trying
-    to prove her innocence.          Your poor judgement has robbed her of her youth
-    and her joy.  "
+  m_text: "The girlfriend was NOT responsible for John Doe\u2019s death.                               The American justice system is flawed so she will spend decades of her life trying to prove her innocence.          Your poor judgement has robbed her of her youth and her joy.  "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -46505,7 +45864,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -46929,6 +46288,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -47381,18 +46741,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 5813924530810530893}
-  message: 'Here''s how it went down:  John Doe got drunk at the bar and bought some
-    granola as a snack. He''s a little drunk so he forgets to check the label for
-    the nut allergy warning. As he stumbles out of the bar and takes a bite of his
-    granola, he starts to experience anaphylaxis. As he is fumbling for his EpiPen,
-    he sets off the gun in his pocket and shoots himself in the foot. He never administers
-    his EpiPen and passes away.                                                His
-    body is found later by two local officers. While the rookie officer takes notes,
-    the senior officer dictates what he observes on the scene. As the senior officer
-    walks over to double-check the rookie''s notes, he accidentally trips, spilling
-    his large hot coffee on the notes, the body, and the scene.           Both senior
-    officer and rookie agree to throw away the evidence they''ve collected, deciding
-    to let you figure it out on your own. And you did, so well done.'
+  message: 'Here''s how it went down:  John Doe got drunk at the bar and bought some granola as a snack. He''s a little drunk so he forgets to check the label for the nut allergy warning. As he stumbles out of the bar and takes a bite of his granola, he starts to experience anaphylaxis. As he is fumbling for his EpiPen, he sets off the gun in his pocket and shoots himself in the foot. He never administers his EpiPen and passes away.                                                His body is found later by two local officers. While the rookie officer takes notes, the senior officer dictates what he observes on the scene. As the senior officer walks over to double-check the rookie''s notes, he accidentally trips, spilling his large hot coffee on the notes, the body, and the scene.           Both senior officer and rookie agree to throw away the evidence they''ve collected, deciding to let you figure it out on your own. And you did, so well done.'
   typingSpeed: 0.02
 --- !u!114 &5348323838684047266
 MonoBehaviour:
@@ -47407,10 +46756,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 5202025662678571062}
-  message: "The girlfriend was NOT responsible for John Doe\u2019s death.                              
-    The American justice system is flawed so she will spend decades of her life trying
-    to prove her innocence.          Your poor judgement has robbed her of her youth
-    and her joy.  "
+  message: "The girlfriend was NOT responsible for John Doe\u2019s death.                               The American justice system is flawed so she will spend decades of her life trying to prove her innocence.          Your poor judgement has robbed her of her youth and her joy.  "
   typingSpeed: 0.02
 --- !u!4 &5350094172430916223
 Transform:
@@ -48485,9 +47831,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 4752083058505529750}
-  message: 'You''re looking at a section of tissue under the microscope collected
-    from the victim that shows both his esophagus and trachea. His esophagus is the
-    hole appearing above, and his trachea is the one below. '
+  message: 'You''re looking at a section of tissue under the microscope collected from the victim that shows both his esophagus and trachea. His esophagus is the hole appearing above, and his trachea is the one below. '
   typingSpeed: 0.02
 --- !u!114 &5574026800767447005
 MonoBehaviour:
@@ -49040,6 +48384,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -49688,7 +49033,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -49832,7 +49177,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -49926,7 +49271,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -49984,18 +49329,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Here''s how it went down:  John Doe got drunk at the bar and bought some
-    granola as a snack. He''s a little drunk so he forgets to check the label for
-    the nut allergy warning. As he stumbles out of the bar and takes a bite of his
-    granola, he starts to experience anaphylaxis. As he is fumbling for his EpiPen,
-    he sets off the gun in his pocket and shoots himself in the foot. He never administers
-    his EpiPen and passes away.                                                His
-    body is found later by two local officers. While the rookie officer takes notes,
-    the senior officer dictates what he observes on the scene. As the senior officer
-    walks over to double-check the rookie''s notes, he accidentally trips, spilling
-    his large hot coffee on the notes, the body, and the scene.           Both senior
-    officer and rookie agree to throw away the evidence they''ve collected, deciding
-    to let you figure it out on your own. And you did, so well done.'
+  m_text: 'Here''s how it went down:  John Doe got drunk at the bar and bought some granola as a snack. He''s a little drunk so he forgets to check the label for the nut allergy warning. As he stumbles out of the bar and takes a bite of his granola, he starts to experience anaphylaxis. As he is fumbling for his EpiPen, he sets off the gun in his pocket and shoots himself in the foot. He never administers his EpiPen and passes away.                                                His body is found later by two local officers. While the rookie officer takes notes, the senior officer dictates what he observes on the scene. As the senior officer walks over to double-check the rookie''s notes, he accidentally trips, spilling his large hot coffee on the notes, the body, and the scene.           Both senior officer and rookie agree to throw away the evidence they''ve collected, deciding to let you figure it out on your own. And you did, so well done.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -50045,7 +49379,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -50291,8 +49625,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 2939801837096182052}
-  message: You've completed enough tasks to be able to figure out How the Victim
-    died. Input the correct answer on the door to leave!
+  message: You've completed enough tasks to be able to figure out How the Victim died. Input the correct answer on the door to leave!
   typingSpeed: 0.02
 --- !u!224 &5871601216988236566
 RectTransform:
@@ -50458,6 +49791,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -50551,7 +49885,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -50631,6 +49965,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -51327,7 +50662,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -51746,9 +51081,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This soil sample was collected at the local grocery store. This sample
-    does not look like it matches the sample found on the victim. Go back to explore
-    the rest of the samples!
+  m_text: This soil sample was collected at the local grocery store. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -51798,7 +51131,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -51986,22 +51319,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!4 &6223389268423827581
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8142560702170999781}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: 0.72270393, z: -0, w: 0.69115776}
-  m_LocalPosition: {x: 103.4003, y: 31.029999, z: -18.2066}
-  m_LocalScale: {x: 4.658031, y: 2.1560264, z: 2.104584}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 8413630761377691098}
-  m_Father: {fileID: 2072111576996482662}
-  m_LocalEulerAnglesHint: {x: 0, y: 92.556, z: 0}
 --- !u!64 &6225341981189094870
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -52226,25 +51543,6 @@ RectTransform:
   m_AnchoredPosition: {x: -0.00012207031, y: 0}
   m_SizeDelta: {x: 1920, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &6232800386545859737
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 4632140347840799059}
-  - component: {fileID: 6712481549411843573}
-  - component: {fileID: 8103712851816203224}
-  - component: {fileID: 8709198598011480347}
-  m_Layer: 0
-  m_Name: gun handle
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
 --- !u!114 &6233440151006417642
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -52484,9 +51782,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This soil sample was collected at the victim's house. This sample does
-    not look like it matches the sample found on the victim. Go back to explore the
-    rest of the samples!
+  m_text: This soil sample was collected at the victim's house. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -52536,7 +51832,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -52577,25 +51873,6 @@ RectTransform:
   m_AnchoredPosition: {x: -429, y: -11}
   m_SizeDelta: {x: 779.8168, y: 767.13}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &6253515007704902429
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1890960710418314761}
-  - component: {fileID: 1915886623606397164}
-  - component: {fileID: 583214144196316802}
-  - component: {fileID: 7304319430336291958}
-  m_Layer: 0
-  m_Name: gun handle (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
 --- !u!1 &6258479258718319791
 GameObject:
   m_ObjectHideFlags: 0
@@ -52727,14 +52004,6 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
---- !u!33 &6293216347207152818
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6304928915319036884}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!114 &6294447153979444734
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -52765,25 +52034,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &6304928915319036884
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8413630761377691098}
-  - component: {fileID: 6293216347207152818}
-  - component: {fileID: 8642815979654011405}
-  - component: {fileID: 2409388993719576294}
-  m_Layer: 0
-  m_Name: temp gun handle
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
 --- !u!33 &6307144762839832330
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -53411,7 +52661,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -53883,27 +53133,6 @@ Transform:
   - {fileID: 7860812583936778629}
   m_Father: {fileID: 3257632523160870002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &6536287928300253486
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8142560702170999781}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &6539317896568866848
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54178,8 +53407,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'This fingerprint looks like it matches one of our suspects! This fingerprint
-    belongs to the victim''s girlfriend.  '
+  m_text: 'This fingerprint looks like it matches one of our suspects! This fingerprint belongs to the victim''s girlfriend.  '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -54229,7 +53457,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -54271,9 +53499,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This soil sample was collected at Johnson Park. This sample does not look
-    like it matches the sample found on the victim. Go back to explore the rest of
-    the samples!
+  m_text: This soil sample was collected at Johnson Park. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -54323,7 +53549,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -54436,7 +53662,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -55179,55 +54405,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 480338043730457019}
   m_CullTransparentMesh: 1
---- !u!23 &6645883022072123852
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8142560702170999781}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 428829ed57c5bc64fa18a2052e4deb49, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &6646236991703815848
 GameObject:
   m_ObjectHideFlags: 0
@@ -55257,8 +54434,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 8544892539713543747}
-  message: 'A specialized gas syringe is then used to extract the gases in the sample
-    which are then injected into the Gas Chromatograph to be measured.   '
+  message: 'A specialized gas syringe is then used to extract the gases in the sample which are then injected into the Gas Chromatograph to be measured.   '
   typingSpeed: 0.01
 --- !u!1 &6649601266203175434
 GameObject:
@@ -55558,14 +54734,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!33 &6712481549411843573
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6232800386545859737}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!114 &6718031129652070568
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -55668,7 +54836,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -55778,7 +54946,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -56215,6 +55383,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -56314,7 +55483,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -56513,7 +55682,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -56772,7 +55941,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -57190,7 +56359,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -58349,7 +57518,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -58451,8 +57620,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 3843913277221302280}
-  message: The gas chromatograph then measures the contents of the different gases
-    within the sample
+  message: The gas chromatograph then measures the contents of the different gases within the sample
   typingSpeed: 0.01
 --- !u!114 &7271358545614810274
 MonoBehaviour:
@@ -58524,7 +57692,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -58725,27 +57893,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!65 &7304319430336291958
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6253515007704902429}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!4 &7304937000535904912
 Transform:
   m_ObjectHideFlags: 0
@@ -59220,7 +58367,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -59748,7 +58895,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -59956,7 +59103,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -60419,7 +59566,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -61006,9 +60153,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 6243014213889689860}
-  message: This soil sample was collected at the victim's house. This sample does
-    not look like it matches the sample found on the victim. Go back to explore the
-    rest of the samples!
+  message: This soil sample was collected at the victim's house. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   typingSpeed: 0.05
 --- !u!224 &7634292145721282007
 RectTransform:
@@ -61173,6 +60318,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -61550,8 +60696,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You have now dusted the room! Now click on the blacklight to look for any
-    forensic evidence.
+  m_text: You have now dusted the room! Now click on the blacklight to look for any forensic evidence.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -61601,7 +60746,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -62133,7 +61278,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2016330574310054437}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 40
@@ -62185,7 +61330,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -62715,7 +61860,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -63111,7 +62256,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -63203,7 +62348,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -63303,7 +62448,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -64281,55 +63426,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8626949820097365516}
   m_Mesh: {fileID: -1367409656921305095, guid: 2b52068a1b765e442bdaca3ad963cc22, type: 3}
---- !u!23 &8103712851816203224
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6232800386545859737}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 53976aafd03aeab43a1edb00bf3e9007, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1 &8107657030417778952
 GameObject:
   m_ObjectHideFlags: 0
@@ -64482,27 +63578,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3835265689312784006}
   m_LocalEulerAnglesHint: {x: 0, y: 173.411, z: 90}
---- !u!1 &8142560702170999781
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6223389268423827581}
-  - component: {fileID: 4360209383518349048}
-  - component: {fileID: 6645883022072123852}
-  - component: {fileID: 6536287928300253486}
-  - component: {fileID: 2307308910008249820}
-  - component: {fileID: 681515446233987754}
-  m_Layer: 0
-  m_Name: temp gun
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
 --- !u!1 &8147280459219766895
 GameObject:
   m_ObjectHideFlags: 0
@@ -64527,46 +63602,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7697407449159344270}
   m_CullTransparentMesh: 1
---- !u!1 &8164078559560555068
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1151388028294613255}
-  - component: {fileID: 2823090747710992461}
-  - component: {fileID: 1587545475779810521}
-  - component: {fileID: 8164078559560555069}
-  m_Layer: 0
-  m_Name: default
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!65 &8164078559560555069
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8164078559560555068}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1.4308283, y: 1.8723836, z: 1.5814149}
-  m_Center: {x: 0.000039100374, y: 0.0127403075, z: 0.040491175}
 --- !u!4 &8165028516451682688
 Transform:
   m_ObjectHideFlags: 0
@@ -64601,6 +63636,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -65095,7 +64131,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -65135,6 +64171,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -65487,10 +64524,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 9038195951634578976}
-  message: 'To maneuver around the morgue, use either the arrow or  WASD keys on
-    your keyboard. Click around the room to discover new evidencec. To interact with
-    an object, click with the left mouse button. Inventory Items will be added to
-    your inventory on click, non-inventory items will not. '
+  message: 'To maneuver around the morgue, use either the arrow or  WASD keys on your keyboard. Click around the room to discover new evidencec. To interact with an object, click with the left mouse button. Inventory Items will be added to your inventory on click, non-inventory items will not. '
   typingSpeed: 0.02
 --- !u!4 &8309559894806790222
 Transform:
@@ -65794,8 +64828,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 47461232293789409}
-  message: '                                                                                                                                                                                                                                          
-    Open the guide book to figure out what is wrong with this section of tissue'
+  message: '                                                                                                                                                                                                                                           Open the guide book to figure out what is wrong with this section of tissue'
   typingSpeed: 0.02
 --- !u!114 &8329642156398184353
 MonoBehaviour:
@@ -66221,14 +65254,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 0}
---- !u!33 &8350365982042933113
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1954185398703758147}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &8354891482336215943
 GameObject:
   m_ObjectHideFlags: 0
@@ -66557,21 +65582,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &8413630761377691098
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6304928915319036884}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 0.2898217, y: -0.6678947, z: 0}
-  m_LocalScale: {x: 1.1030064, y: 0.4628621, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 6223389268423827581}
-  m_LocalEulerAnglesHint: {x: 0, y: -90, z: 90}
 --- !u!4 &8423277663061030063
 Transform:
   m_ObjectHideFlags: 0
@@ -67050,9 +66060,7 @@ MonoBehaviour:
   m_text: 'Tissue Gram Stain:
 
 
-    The human body is full of naturally occuring
-    gram positive and gram negative bacteria, doesnt seem like theres any unnatural
-    clusters or an excessive amount.'
+    The human body is full of naturally occuring gram positive and gram negative bacteria, doesnt seem like theres any unnatural clusters or an excessive amount.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -67102,7 +66110,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -67660,8 +66668,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A specialized gas syringe is then used to extract the gases in the sample
-    which are then injected into the Gas Chromatograph to be measured. \r\n\r\n"
+  m_text: "A specialized gas syringe is then used to extract the gases in the sample which are then injected into the Gas Chromatograph to be measured. \r\n\r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -67711,7 +66718,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -68087,7 +67094,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -68341,7 +67348,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -68578,55 +67585,6 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
---- !u!23 &8642815979654011405
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6304928915319036884}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 428829ed57c5bc64fa18a2052e4deb49, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!23 &8665338301921509072
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -68857,27 +67815,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!65 &8709198598011480347
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6232800386545859737}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!224 &8710052369066435392
 RectTransform:
   m_ObjectHideFlags: 0
@@ -69174,7 +68111,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -69979,7 +68916,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -70856,7 +69793,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -71152,6 +70089,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -71808,10 +70746,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'To maneuver around the morgue, use either the arrow or  WASD keys on your
-    keyboard. Click around the room to discover new evidencec. To interact with an
-    object, click with the left mouse button. Inventory Items will be added to your
-    inventory on click, non-inventory items will not. '
+  m_text: 'To maneuver around the morgue, use either the arrow or  WASD keys on your keyboard. Click around the room to discover new evidencec. To interact with an object, click with the left mouse button. Inventory Items will be added to your inventory on click, non-inventory items will not. '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -71861,7 +70796,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -72184,7 +71119,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -72432,6 +71367,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &9168236295138188486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4471789687507228088}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b94c6dd78f8b0440b57b6d6f29a4125, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InspectionTarget
+  information: "28\xB0C"
 --- !u!1 &9179172237703005611
 GameObject:
   m_ObjectHideFlags: 0
@@ -72597,10 +71545,10 @@ SceneRoots:
   - {fileID: 6122801211861915856}
   - {fileID: 3107621320225470495}
   - {fileID: 2072111576996482662}
-  - {fileID: 543450651836708959}
   - {fileID: 543450653638796658}
   - {fileID: 1346160187}
   - {fileID: 445212626}
+  - {fileID: 347907920}
   - {fileID: 8573117149778934007}
   - {fileID: 543450651762620950}
   - {fileID: 543450651846047603}
