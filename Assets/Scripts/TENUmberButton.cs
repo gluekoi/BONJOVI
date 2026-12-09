@@ -24,6 +24,10 @@ public class TENUmberButton : MonoBehaviour
     
     public Animator WhenDoorAnim; 
 
+    public GameObject RigorMortis;
+    public GameObject LivorMortis;
+    
+
 
     public void bt1()
     {
@@ -76,7 +80,9 @@ public class TENUmberButton : MonoBehaviour
             Debug.Log("Success");
             WhenDoorAnim.Play("WhenDoorAnim");
             keypadPannel.SetActive(false);
+          
         }
+
         else 
         {
             Debug.Log("Failed");
