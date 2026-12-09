@@ -226,7 +226,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -363,7 +363,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -725,7 +725,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -862,7 +862,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1100,9 +1100,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 246005870}
-  message: 'You correctly deduced that John Doe died                                                    
-    at 2:30 AM                                                at the Black Dirt Bar                                
-    because of Anaphylaxis in response to an allergic reaction '
+  message: 'You correctly deduced that John Doe died                                                     at 2:30 AM                                                at the Black Dirt Bar                                 because of Anaphylaxis in response to an allergic reaction '
   typingSpeed: 0.02
 --- !u!114 &246005870
 MonoBehaviour:
@@ -1124,9 +1122,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'You correctly deduced that John Doe died                                                    
-    at 2:30 AM                                                at the Black Dirt Bar                                
-    because of Anaphylaxis in response to an allergic reaction
+  m_text: 'You correctly deduced that John Doe died                                                     at 2:30 AM                                                at the Black Dirt Bar                                 because of Anaphylaxis in response to an allergic reaction
 
 '
   m_isRightToLeft: 0
@@ -1178,7 +1174,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1281,6 +1277,8 @@ MonoBehaviour:
   objectToHide: {fileID: 285937999}
   backButton: {fileID: 6609987403904224200}
   blacklightMan: {fileID: 5536685376112594806}
+  objHighlight: {fileID: 0}
+  manager: {fileID: 0}
 --- !u!23 &285938003
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1445,7 +1443,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1582,7 +1580,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1719,7 +1717,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2197,7 +2195,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2284,8 +2282,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You were able to find all the correct answers about our John Doe in time
-    to take your lunch break!
+  m_text: You were able to find all the correct answers about our John Doe in time to take your lunch break!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -2335,7 +2332,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2670,6 +2667,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -2939,7 +2937,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3076,7 +3074,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3432,7 +3430,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -3807,7 +3805,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -4016,7 +4014,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6180,7 +6178,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6226,6 +6224,7 @@ GameObject:
   - component: {fileID: 1722400998}
   - component: {fileID: 1722400997}
   - component: {fileID: 1722401003}
+  - component: {fileID: 1722401004}
   m_Layer: 0
   m_Name: newplayer?
   m_TagString: Untagged
@@ -6437,6 +6436,22 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &1722401004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722400995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ec29793ecdb6fa4bad081a49db778b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OBJHighlight
+  raycastOrigin: {fileID: 2141018387}
+  rayDistance: 100
+  manager: {fileID: 7060412654882690541}
+  gunIsActive: 0
 --- !u!1 &1771267296
 GameObject:
   m_ObjectHideFlags: 0
@@ -6750,7 +6765,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -6903,7 +6918,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1865514513}
-  - component: {fileID: 1865514512}
   m_Layer: 0
   m_Name: Temp Gun Child
   m_TagString: Untagged
@@ -6911,22 +6925,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 0
---- !u!114 &1865514512
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1865514511}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e3bf4d989110c064fade274f3f9c06fb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TEObject_switch
-  objectToShow: {fileID: 0}
-  objectToHide: {fileID: 1865514511}
-  backButton: {fileID: 0}
-  blacklightMan: {fileID: 0}
 --- !u!4 &1865514513
 Transform:
   m_ObjectHideFlags: 0
@@ -6941,6 +6939,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 868062432}
+  - {fileID: 2141018387}
   m_Father: {fileID: 634259367684456428}
   m_LocalEulerAnglesHint: {x: -99.131, y: 164.297, z: -243.305}
 --- !u!1 &1887050297
@@ -7243,7 +7242,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -7380,7 +7379,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -7629,7 +7628,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -7900,6 +7899,37 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2098527041}
   m_CullTransparentMesh: 1
+--- !u!1 &2141018386
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2141018387}
+  m_Layer: 0
+  m_Name: raycastorigin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2141018387
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2141018386}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000000029802315, y: 0.7147568, z: -0.00000018626447, w: 0.69937307}
+  m_LocalPosition: {x: -8.39, y: 0.14, z: -4.59}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1865514513}
+  m_LocalEulerAnglesHint: {x: 0, y: 91.247, z: 0}
 --- !u!1 &2130482292671776
 GameObject:
   m_ObjectHideFlags: 0
@@ -8259,8 +8289,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "                                                                                                    
-    \nOpen the guide book to figure out what is wrong with this section of tissue"
+  m_text: "                                                                                                     \nOpen the guide book to figure out what is wrong with this section of tissue"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -8310,7 +8339,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -8475,6 +8504,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -9241,9 +9271,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 4587016962735468413}
-  message: This soil sample was collected at the "best friend's" house. This sample
-    does not look like it matches the sample found on the victim. Go back to explore
-    the rest of the samples!
+  message: This soil sample was collected at the "best friend's" house. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   typingSpeed: 0.05
 --- !u!224 &208326043074466253
 RectTransform:
@@ -9660,9 +9688,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Now to find out more about this tissue, you can try applying a couple
-    stains. Open the guide book to find out more about stains and what each one does.
-    \n"
+  m_text: "Now to find out more about this tissue, you can try applying a couple stains. Open the guide book to find out more about stains and what each one does. \n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -9712,7 +9738,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -9840,7 +9866,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -10681,7 +10707,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ec29793ecdb6fa4bad081a49db778b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OBJHighlight
-  playerCamera: {fileID: 4667554329438729109}
+  raycastOrigin: {fileID: 0}
   rayDistance: 100
   manager: {fileID: 7060412654882690541}
   gunIsActive: 0
@@ -10917,7 +10943,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -11759,7 +11785,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -12141,6 +12167,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -12275,17 +12302,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 2990299775182009269}
-  message: "A body has been discovered in your small town.                           
-    Unfortunately, all the evidence from this body has disappeared. As the medical
-    examiner, it is up to you to determine the approximate time, location, and cause
-    of death for this John Doe.                                                                
-    Several suspects close to the deceased have been detained:  the local bartender,
-    the suspect\u2019s girlfriend, and the suspect\u2019s best friend.                                                   
-    Use the medical instruments and reference information to learn more about the
-    body. You can unlock more clues about the body by making correct choices.   Utilize
-    the information you gather to determine either the  innocence or guilt of the
-    detained suspects.                                                                                  
-    If you\u2019ve answered correctly, you will be able to ESCAPE THE MORGUE!"
+  message: "A body has been discovered in your small town.                            Unfortunately, all the evidence from this body has disappeared. As the medical examiner, it is up to you to determine the approximate time, location, and cause of death for this John Doe.                                                                 Several suspects close to the deceased have been detained:  the local bartender, the suspect\u2019s girlfriend, and the suspect\u2019s best friend.                                                    Use the medical instruments and reference information to learn more about the body. You can unlock more clues about the body by making correct choices.   Utilize the information you gather to determine either the  innocence or guilt of the detained suspects.                                                                                   If you\u2019ve answered correctly, you will be able to ESCAPE THE MORGUE!"
   typingSpeed: 0.02
 --- !u!114 &681515446233987754
 MonoBehaviour:
@@ -12761,7 +12778,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -13196,7 +13213,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -13433,7 +13450,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -13783,6 +13800,7 @@ GameObject:
   - component: {fileID: 919132147831153382}
   - component: {fileID: 919132147831153383}
   - component: {fileID: 919132147831153384}
+  - component: {fileID: 919132147831153385}
   m_Layer: 0
   m_Name: Temp Gun
   m_TagString: Untagged
@@ -13806,6 +13824,8 @@ MonoBehaviour:
   objectToHide: {fileID: 919132147831153381}
   backButton: {fileID: 4048365666803154164}
   blacklightMan: {fileID: 5536685376112594806}
+  objHighlight: {fileID: 0}
+  manager: {fileID: 0}
 --- !u!64 &919132147831153383
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -13849,6 +13869,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 3.6157506, y: 1, z: 4.403992}
   m_Center: {x: -10.0510435, y: -0.00012637321, z: -5.626957}
+--- !u!114 &919132147831153385
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 919132147831153381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab9e7e7ed944994489938d22f0afafea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickToInspect
+  manager: {fileID: 7060412654882690541}
 --- !u!1 &919132149115289544
 GameObject:
   m_ObjectHideFlags: 0
@@ -13938,7 +13971,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -14754,7 +14787,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -14794,6 +14827,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -15435,7 +15469,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -15862,7 +15896,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -16014,7 +16048,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -16918,7 +16952,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -17675,6 +17709,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -19172,6 +19207,8 @@ MonoBehaviour:
   m_FlexibleWidth: -1
   m_FlexibleHeight: -1
   m_LayoutPriority: 1
+  m_MaxWidth: -1
+  m_MaxHeight: -1
 --- !u!114 &1594852205174866108
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -19283,8 +19320,7 @@ MonoBehaviour:
   m_text: 'IgE Stain:
 
 
-    Wowee, those antibodies were definitely hard at work!
-    Must have been in reaction to something.
+    Wowee, those antibodies were definitely hard at work! Must have been in reaction to something.
 
 '
   m_isRightToLeft: 0
@@ -19336,7 +19372,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -20011,7 +20047,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -20346,7 +20382,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -20833,7 +20869,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -21114,7 +21150,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -21198,8 +21234,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 7060412654882690541}
-        m_TargetAssemblyTypeName: InteractionManager, Assembly-CSharp
+      - m_Target: {fileID: 919132147831153382}
+        m_TargetAssemblyTypeName: TEObject_switch, Assembly-CSharp
         m_MethodName: GoBack
         m_Mode: 1
         m_Arguments:
@@ -22884,9 +22920,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 5003546706204434465}
-  message: Hmmm.... This soil sample was collected at the Black Dirt Bar. This sample
-    appears to be the same as the one taken from the victim's finger nails. Keep
-    this in mind...
+  message: Hmmm.... This soil sample was collected at the Black Dirt Bar. This sample appears to be the same as the one taken from the victim's finger nails. Keep this in mind...
   typingSpeed: 0.05
 --- !u!224 &2111264204030691249
 RectTransform:
@@ -22925,6 +22959,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -23149,7 +23184,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -23364,9 +23399,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 2505813844229720108}
-  message: Hmmm.... This soil sample was collected at the "girlfriend's" house. This
-    sample appears to be the same as the one taken from the victim's finger nails.
-    Keep this in mind...
+  message: Hmmm.... This soil sample was collected at the "girlfriend's" house. This sample appears to be the same as the one taken from the victim's finger nails. Keep this in mind...
   typingSpeed: 0.05
 --- !u!222 &2250394744550440868
 CanvasRenderer:
@@ -23626,6 +23659,8 @@ MonoBehaviour:
   objectToHide: {fileID: 8142560702170999781}
   backButton: {fileID: 4048365666803154164}
   blacklightMan: {fileID: 5536685376112594806}
+  objHighlight: {fileID: 0}
+  manager: {fileID: 0}
 --- !u!1 &2317861196522205796
 GameObject:
   m_ObjectHideFlags: 0
@@ -23841,7 +23876,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -24455,9 +24490,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Hmmm.... This soil sample was collected at the "girlfriend's" house. This
-    sample appears to be the same as the one taken from the victim's finger nails.
-    Keep this in mind...
+  m_text: Hmmm.... This soil sample was collected at the "girlfriend's" house. This sample appears to be the same as the one taken from the victim's finger nails. Keep this in mind...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -24507,7 +24540,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -24586,6 +24619,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1635199226154344383}
+  - component: {fileID: 2522011768740489019}
   m_Layer: 8
   m_Name: Body
   m_TagString: Untagged
@@ -24593,6 +24627,19 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!114 &2522011768740489019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2522011768740489018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cf825cb4de469743bf30e79c0b1ae06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractiveTarget
+  message: 28 C
 --- !u!222 &2533618460733693477
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -25017,7 +25064,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5739407249726521449}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 2
@@ -25069,7 +25116,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -25092,6 +25139,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -25669,7 +25717,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -26607,9 +26655,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 6209244686432005265}
-  message: This soil sample was collected at the local grocery store. This sample
-    does not look like it matches the sample found on the victim. Go back to explore
-    the rest of the samples!
+  message: This soil sample was collected at the local grocery store. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   typingSpeed: 0.05
 --- !u!224 &2906588753157248819
 RectTransform:
@@ -26845,8 +26891,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You've completed enough tasks to be able to figure out How the Victim died.
-    Input the correct answer on the door to leave!
+  m_text: You've completed enough tasks to be able to figure out How the Victim died. Input the correct answer on the door to leave!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -26896,7 +26941,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -27087,17 +27132,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A body has been discovered in your small town.                           
-    Unfortunately, all the evidence from this body has disappeared. As the medical
-    examiner, it is up to you to determine the approximate time, location, and cause
-    of death for this John Doe.                                                                
-    Several suspects close to the deceased have been detained:  the local bartender,
-    the suspect\u2019s girlfriend, and the suspect\u2019s best friend.                                                   
-    Use the medical instruments and reference information to learn more about the
-    body. You can unlock more clues about the body by making correct choices.   Utilize
-    the information you gather to determine either the  innocence or guilt of the
-    detained suspects.                                                                                  
-    If you\u2019ve answered correctly, you will be able to ESCAPE THE MORGUE!"
+  m_text: "A body has been discovered in your small town.                            Unfortunately, all the evidence from this body has disappeared. As the medical examiner, it is up to you to determine the approximate time, location, and cause of death for this John Doe.                                                                 Several suspects close to the deceased have been detained:  the local bartender, the suspect\u2019s girlfriend, and the suspect\u2019s best friend.                                                    Use the medical instruments and reference information to learn more about the body. You can unlock more clues about the body by making correct choices.   Utilize the information you gather to determine either the  innocence or guilt of the detained suspects.                                                                                   If you\u2019ve answered correctly, you will be able to ESCAPE THE MORGUE!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -27147,7 +27182,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -27846,6 +27881,8 @@ MonoBehaviour:
   objectToHide: {fileID: 1570100288169279254}
   backButton: {fileID: 6609987403904224200}
   blacklightMan: {fileID: 5536685376112594806}
+  objHighlight: {fileID: 0}
+  manager: {fileID: 0}
 --- !u!4 &3167787536679803268
 Transform:
   m_ObjectHideFlags: 0
@@ -28642,6 +28679,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -28717,7 +28755,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -29100,7 +29138,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -29461,7 +29499,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -30704,7 +30742,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -30905,8 +30943,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 257092887886162992}
-  message: 'Now to find out more about this tissue, you can try applying a couple
-    stains. Open the guide book to find out more about stains and what each one does.  '
+  message: 'Now to find out more about this tissue, you can try applying a couple stains. Open the guide book to find out more about stains and what each one does.  '
   typingSpeed: 0.02
 --- !u!33 &3732228691168484114
 MeshFilter:
@@ -31954,8 +31991,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The gas chromatograph then measures the contents of the different gases
-    within the sample
+  m_text: The gas chromatograph then measures the contents of the different gases within the sample
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -32005,7 +32041,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -32705,7 +32741,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -32799,7 +32835,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -33387,7 +33423,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -34200,9 +34236,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You have collected a soil sample from the victim's finger nails. Compare
-    the sample to the one's already collected in the data log. Help find the location
-    of the crime scene!
+  m_text: You have collected a soil sample from the victim's finger nails. Compare the sample to the one's already collected in the data log. Help find the location of the crime scene!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -34252,7 +34286,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -35512,8 +35546,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You have selected the dusting powder. Shake the item to dust the objects 
-    in the room.
+  m_text: You have selected the dusting powder. Shake the item to dust the objects  in the room.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -35563,7 +35596,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -35645,6 +35678,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -35817,8 +35851,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 4996436970830977153}
-  message: You can use this syringe to collect a sample of blood to use in the Gas
-    Chromatography Machine
+  message: You can use this syringe to collect a sample of blood to use in the Gas Chromatography Machine
   typingSpeed: 0.01
 --- !u!223 &4375848653370709333
 Canvas:
@@ -35838,6 +35871,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -36093,9 +36127,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 4143267538704132972}
-  message: You have collected a soil sample from the victim's finger nails. Compare
-    the sample to the one's already collected in the data log. Help find the location
-    of the crime scene!
+  message: You have collected a soil sample from the victim's finger nails. Compare the sample to the one's already collected in the data log. Help find the location of the crime scene!
   typingSpeed: 0.05
 --- !u!222 &4425303611623730026
 CanvasRenderer:
@@ -36206,7 +36238,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -36506,9 +36538,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 6598775064015179540}
-  message: This soil sample was collected at Johnson Park. This sample does not look
-    like it matches the sample found on the victim. Go back to explore the rest of
-    the samples!
+  message: This soil sample was collected at Johnson Park. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   typingSpeed: 0.05
 --- !u!65 &4505979612615472428
 BoxCollider:
@@ -36849,8 +36879,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 6587068865291026974}
-  message: 'This fingerprint looks like it matches one of our suspects! This fingerprint
-    belongs to the victim''s girlfriend. '
+  message: 'This fingerprint looks like it matches one of our suspects! This fingerprint belongs to the victim''s girlfriend. '
   typingSpeed: 0.05
 --- !u!224 &4543489034327942608
 RectTransform:
@@ -36984,9 +37013,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This soil sample was collected at the "best friend's" house. This sample
-    does not look like it matches the sample found on the victim. Go back to explore
-    the rest of the samples!
+  m_text: This soil sample was collected at the "best friend's" house. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -37036,7 +37063,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -37334,9 +37361,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Before placing a blood sample to be measured in the gas chromatograph,
-    they have to be prepared. The sample is usually heated to separate volatile gases
-    like ethanol from the blood. '
+  m_text: 'Before placing a blood sample to be measured in the gas chromatograph, they have to be prepared. The sample is usually heated to separate volatile gases like ethanol from the blood. '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -37386,7 +37411,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -37493,7 +37518,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -37585,7 +37610,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -37875,7 +37900,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -38030,9 +38055,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 4625568321448662520}
-  message: 'Before placing a blood sample to be measured in the gas chromatograph,
-    they have to be prepared. The sample is usually heated to separate volatile gases
-    like ethanol from the blood. '
+  message: 'Before placing a blood sample to be measured in the gas chromatograph, they have to be prepared. The sample is usually heated to separate volatile gases like ethanol from the blood. '
   typingSpeed: 0.01
 --- !u!224 &4738153581504967539
 RectTransform:
@@ -38159,7 +38182,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -38218,9 +38241,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "You're looking at a section of tissue under the microscope collected from
-    the victim that shows both his esophagus and trachea. His esophagus is the hole
-    appearing above, and his trachea is the one below. \n"
+  m_text: "You're looking at a section of tissue under the microscope collected from the victim that shows both his esophagus and trachea. His esophagus is the hole appearing above, and his trachea is the one below. \n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -38270,7 +38291,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -38514,8 +38535,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 1852971009837159784}
-  message: '                                                                                                                                                                                               
-    Click each stain to apply it on the slide, and click done to exit the microscope'
+  message: '                                                                                                                                                                                                Click each stain to apply it on the slide, and click done to exit the microscope'
   typingSpeed: 0.02
 --- !u!224 &4795237041235997644
 RectTransform:
@@ -39468,7 +39488,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -39648,8 +39668,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "You can use this syringe to collect a sample of blood to use in the Gas
-    Chromatography Machine \r\n"
+  m_text: "You can use this syringe to collect a sample of blood to use in the Gas Chromatography Machine \r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -39699,7 +39718,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -39759,9 +39778,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Hmmm.... This soil sample was collected at the Black Dirt Bar. This sample
-    appears to be the same as the one taken from the victim's finger nails. Keep
-    this in mind...
+  m_text: Hmmm.... This soil sample was collected at the Black Dirt Bar. This sample appears to be the same as the one taken from the victim's finger nails. Keep this in mind...
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -39811,7 +39828,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -40194,6 +40211,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -41360,6 +41378,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -42681,9 +42700,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 4752083058505529750}
-  message: 'You''re looking at a section of tissue under the microscope collected
-    from the victim that shows both his esophagus and trachea. His esophagus is the
-    hole appearing above, and his trachea is the one below. '
+  message: 'You''re looking at a section of tissue under the microscope collected from the victim that shows both his esophagus and trachea. His esophagus is the hole appearing above, and his trachea is the one below. '
   typingSpeed: 0.02
 --- !u!114 &5574026800767447005
 MonoBehaviour:
@@ -43309,6 +43326,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -44033,7 +44051,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -44159,7 +44177,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -44253,7 +44271,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -44483,8 +44501,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 2939801837096182052}
-  message: You've completed enough tasks to be able to figure out How the Victim
-    died. Input the correct answer on the door to leave!
+  message: You've completed enough tasks to be able to figure out How the Victim died. Input the correct answer on the door to leave!
   typingSpeed: 0.02
 --- !u!224 &5871601216988236566
 RectTransform:
@@ -44630,6 +44647,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -44723,7 +44741,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -44833,6 +44851,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -45354,7 +45373,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -46117,9 +46136,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This soil sample was collected at the local grocery store. This sample
-    does not look like it matches the sample found on the victim. Go back to explore
-    the rest of the samples!
+  m_text: This soil sample was collected at the local grocery store. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -46169,7 +46186,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -46863,9 +46880,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This soil sample was collected at the victim's house. This sample does
-    not look like it matches the sample found on the victim. Go back to explore the
-    rest of the samples!
+  m_text: This soil sample was collected at the victim's house. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -46915,7 +46930,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -47753,7 +47768,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -48007,7 +48022,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -48703,8 +48718,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'This fingerprint looks like it matches one of our suspects! This fingerprint
-    belongs to the victim''s girlfriend.  '
+  m_text: 'This fingerprint looks like it matches one of our suspects! This fingerprint belongs to the victim''s girlfriend.  '
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -48754,7 +48768,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -48796,9 +48810,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This soil sample was collected at Johnson Park. This sample does not look
-    like it matches the sample found on the victim. Go back to explore the rest of
-    the samples!
+  m_text: This soil sample was collected at Johnson Park. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -48848,7 +48860,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -48961,7 +48973,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -49758,8 +49770,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 8544892539713543747}
-  message: 'A specialized gas syringe is then used to extract the gases in the sample
-    which are then injected into the Gas Chromatograph to be measured.   '
+  message: 'A specialized gas syringe is then used to extract the gases in the sample which are then injected into the Gas Chromatograph to be measured.   '
   typingSpeed: 0.01
 --- !u!1 &6649601266203175434
 GameObject:
@@ -50175,7 +50186,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -50285,7 +50296,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -50823,7 +50834,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -50998,7 +51009,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -51601,7 +51612,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -52029,11 +52040,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51a75e39fe575e44497b84a0c53a17e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractionManager
-  originalObject: {fileID: 8142560702170999781}
-  cameraObject: {fileID: 6829251032203913382}
+  originalObject: {fileID: 919132147831153381}
+  cameraObject: {fileID: 1865514511}
   backButton: {fileID: 4048365666803154164}
   infoText: {fileID: 2332296100916904654}
   canShowInformation: 0
+  objHighlight: {fileID: 1722401004}
 --- !u!1 &7061921195762205879
 GameObject:
   m_ObjectHideFlags: 0
@@ -52605,7 +52617,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -52898,8 +52910,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 3843913277221302280}
-  message: The gas chromatograph then measures the contents of the different gases
-    within the sample
+  message: The gas chromatograph then measures the contents of the different gases within the sample
   typingSpeed: 0.01
 --- !u!114 &7271358545614810274
 MonoBehaviour:
@@ -52971,7 +52982,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -53635,7 +53646,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -54134,7 +54145,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -54312,7 +54323,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -55187,7 +55198,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -55348,9 +55359,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWritertext
   dialogueText: {fileID: 6243014213889689860}
-  message: This soil sample was collected at the victim's house. This sample does
-    not look like it matches the sample found on the victim. Go back to explore the
-    rest of the samples!
+  message: This soil sample was collected at the victim's house. This sample does not look like it matches the sample found on the victim. Go back to explore the rest of the samples!
   typingSpeed: 0.05
 --- !u!114 &7634860976421701440
 MonoBehaviour:
@@ -55518,6 +55527,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -55740,8 +55750,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You have now dusted the room! Now click on the blacklight to look for any
-    forensic evidence.
+  m_text: You have now dusted the room! Now click on the blacklight to look for any forensic evidence.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -55791,7 +55800,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -56308,7 +56317,7 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2016330574310054437}
   m_Enabled: 1
-  serializedVersion: 12
+  serializedVersion: 13
   m_Type: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 40
@@ -56360,7 +56369,7 @@ Light:
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ForceVisible: 0
-  m_ShadowRadius: 0
+  m_ShapeRadius: 0
   m_ShadowAngle: 0
   m_LightUnit: 1
   m_LuxAtDistance: 1
@@ -56880,7 +56889,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -57318,7 +57327,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -57467,7 +57476,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -58237,7 +58246,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -58792,7 +58801,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!1 &8147280459219766895
 GameObject:
   m_ObjectHideFlags: 0
@@ -58836,8 +58845,8 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!64 &8164078559560555069
-MeshCollider:
+--- !u!65 &8164078559560555069
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -58854,10 +58863,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -2432090755550338912, guid: a1844b6cf9f8b9042aba5bb31575f909, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 1.4308283, y: 1.8723836, z: 1.5814149}
+  m_Center: {x: 0.000039100374, y: 0.0127403075, z: 0.040491175}
 --- !u!4 &8165028516451682688
 Transform:
   m_ObjectHideFlags: 0
@@ -59363,7 +59371,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -59756,9 +59764,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TETypeWrtiterText
   dialogueText: {fileID: 9038195951634578976}
-  message: To maneuver around the morgue, use either the arrow or  WASD keys on your
-    keyboard.                                                                                                                     
-    To interact with an object, click with the left mouse button.
+  message: To maneuver around the morgue, use either the arrow or  WASD keys on your keyboard.                                                                                                                      To interact with an object, click with the left mouse button.
   typingSpeed: 0.02
 --- !u!4 &8309559894806790222
 Transform:
@@ -60062,8 +60068,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KaileeTETypeWritertext
   dialogueText: {fileID: 47461232293789409}
-  message: '                                                                                                                                                                                                                                          
-    Open the guide book to figure out what is wrong with this section of tissue'
+  message: '                                                                                                                                                                                                                                           Open the guide book to figure out what is wrong with this section of tissue'
   typingSpeed: 0.02
 --- !u!1 &8326965373736535318
 GameObject:
@@ -61429,9 +61434,7 @@ MonoBehaviour:
   m_text: 'Tissue Gram Stain:
 
 
-    The human body is full of naturally occuring
-    gram positive and gram negative bacteria, doesnt seem like theres any unnatural
-    clusters or an excessive amount.'
+    The human body is full of naturally occuring gram positive and gram negative bacteria, doesnt seem like theres any unnatural clusters or an excessive amount.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -61481,7 +61484,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -62013,8 +62016,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A specialized gas syringe is then used to extract the gases in the sample
-    which are then injected into the Gas Chromatograph to be measured. \r\n\r\n"
+  m_text: "A specialized gas syringe is then used to extract the gases in the sample which are then injected into the Gas Chromatograph to be measured. \r\n\r\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -62064,7 +62066,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -62394,7 +62396,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -62610,7 +62612,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -63408,7 +63410,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -64191,7 +64193,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -64949,6 +64951,8 @@ MonoBehaviour:
   objectToHide: {fileID: 6967037161141806413}
   backButton: {fileID: 6609987403904224200}
   blacklightMan: {fileID: 5536685376112594806}
+  objHighlight: {fileID: 0}
+  manager: {fileID: 0}
 --- !u!65 &8912376352450151578
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -65055,7 +65059,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -65333,6 +65337,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -65956,9 +65961,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: To maneuver around the morgue, use either the arrow or  WASD keys on your
-    keyboard.                                                                                                                     
-    To interact with an object, click with the left mouse button.
+  m_text: To maneuver around the morgue, use either the arrow or  WASD keys on your keyboard.                                                                                                                      To interact with an object, click with the left mouse button.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
   m_sharedMaterial: {fileID: -8712748231687870954, guid: cfb0b8a7fc0e1284ba11ca855f490869, type: 2}
@@ -66008,7 +66011,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -66327,7 +66330,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
