@@ -18,18 +18,32 @@ public class OBJHighlight : MonoBehaviour
         public Color originalColor;
     }
 
-    private List<OriginalMaterial> originalMaterials = new List<OriginalMaterial>();
+    private List<OriginalMaterial> originalMaterials =
+        new List<OriginalMaterial>();
 
     void Update()
     {
-        if(raycastOrigin == null) return;
+        if (!gunIsActive || raycastOrigin == null)
+            return;
 
-        Ray ray = new Ray(raycastOrigin.position, raycastOrigin.forward);
-        Debug.DrawRay(ray.origin, ray.direction * rayDistance, Color.red);
+        Ray ray = new Ray(
+            raycastOrigin.position,
+            raycastOrigin.forward
+        );
+
+        Debug.DrawRay(
+            ray.origin,
+            ray.direction * rayDistance,
+            Color.red
+        );
 
         RaycastHit hit;
 
-        bool hasHit = Physics.Raycast(ray, out hit, rayDistance);
+        bool hasHit = Physics.Raycast(
+            ray,
+            out hit,
+            rayDistance
+        );
 
         InteractiveTarget target = null;
 
@@ -47,25 +61,26 @@ public class OBJHighlight : MonoBehaviour
             if (currentTarget != null)
             {
                 ApplyHighlight(currentTarget);
+
+                if (manager != null)
+                {
+                    manager.ShowInformation(currentTarget.message);
+                }
             }
-        }
-        
-        if (gunIsActive && currentTarget != null && Input.GetMouseButtonDown(0))
-        {
-           if(manager != null)
-           {
-            manager.ShowInformation("28°C");
-           }
-           else
-           {
-            Debug.LogError("Interaction Manager is not assigned");
-           }
+            else
+            {
+                if (manager != null)
+                {
+                    manager.HideInformation();
+                }
+            }
         }
     }
 
     void ApplyHighlight(InteractiveTarget target)
     {
-        Renderer[] renderers = target.GetComponentsInChildren<Renderer>();
+        Renderer[] renderers =
+            target.GetComponentsInChildren<Renderer>();
 
         foreach (Renderer rend in renderers)
         {
@@ -100,7 +115,10 @@ public class OBJHighlight : MonoBehaviour
         {
             if (original.material != null)
             {
-                original.material.SetColor(original.colorProperty, original.originalColor);
+                original.material.SetColor(
+                    original.colorProperty,
+                    original.originalColor
+                );
             }
         }
 
@@ -111,5 +129,10 @@ public class OBJHighlight : MonoBehaviour
     {
         RemoveHighlight();
         currentTarget = null;
+
+        if (manager != null)
+        {
+            manager.HideInformation();
+        }
     }
 }

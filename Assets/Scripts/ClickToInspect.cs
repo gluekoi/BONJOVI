@@ -2,10 +2,19 @@ using UnityEngine;
 
 public class ClickToInspect : MonoBehaviour
 {
-   public InteractionManager manager;
+    public TEInspectionCheck teInspectionCheck;
 
-   private void OnMouseDown()
-   {
-    manager.EnterInspection();
-   }
+    private void OnMouseDown()
+    {
+         Debug.Log("Original object clicked!");
+
+        if (teInspectionCheck!= null)
+        {
+            teInspectionCheck.EnterInspection();
+        }
+        else
+        {
+            Debug.LogError("Inspection switch is missing!");
+        }
+    }
 }
