@@ -19,7 +19,12 @@ public class TENUmberButton : MonoBehaviour
     public GameObject button0;
     public GameObject Clearbutton;
     public GameObject Enterbutton;
+
+    public GameObject keypadPannel;
     
+    public Animator WhenDoorAnim; 
+
+
     public void bt1()
     {
         CharHolder.text = CharHolder.text + "1";
@@ -69,6 +74,8 @@ public class TENUmberButton : MonoBehaviour
         if (CharHolder.text =="0230")
         {
             Debug.Log("Success");
+            WhenDoorAnim.Play("WhenDoorAnim");
+            keypadPannel.SetActive(false);
         }
         else 
         {

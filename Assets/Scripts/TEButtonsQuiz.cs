@@ -22,6 +22,10 @@ public class TEButtonsQuiz : MonoBehaviour
 
     private int selectedButtonIndex = -1;
 
+    public GameObject mapPannel;
+    
+    public Animator WhereDoor; 
+
     
     void Start()
     {
@@ -53,6 +57,8 @@ public class TEButtonsQuiz : MonoBehaviour
         if (selectedButtonIndex == correctButtonIndex)
         {
             Debug.Log("Correct Answer!");
+            WhereDoor.Play("WhereDoor");
+            mapPannel.SetActive(false);
         }
         else 
         {
