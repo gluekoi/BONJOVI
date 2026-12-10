@@ -24,7 +24,9 @@ public class TEButtonsQuiz : MonoBehaviour
 
     public GameObject mapPannel;
     
-    public Animator WhereDoor; 
+    public Animator WhereDoor;
+
+    public GameObject syringe;
 
     
     void Start()
@@ -59,6 +61,7 @@ public class TEButtonsQuiz : MonoBehaviour
             Debug.Log("Correct Answer!");
             WhereDoor.Play("WhereDoor");
             mapPannel.SetActive(false);
+            syringe.SetActive(true);
         }
         else 
         {
