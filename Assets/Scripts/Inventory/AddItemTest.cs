@@ -40,6 +40,8 @@ public class AddItemTest : MonoBehaviour
     
     public GameObject textPanel;
     public GameObject syringeText;
+    public GameObject petriText;
+    public GameObject histoSlideText;
 
     public GameObject gasChroma1;
     public GameObject gasChroma2;
@@ -182,9 +184,10 @@ public class AddItemTest : MonoBehaviour
             
             return itemImage2;
             case "SlideBox":
-
-            return itemImage3;
-            case "Petri": 
+                StartCoroutine(HistoSlideText());
+                return itemImage3;
+            case "Petri":
+                StartCoroutine(PetriText());
             return itemImage4;
             case "Test Cube 5": return itemImage5;
             case "Test Cube 6": return itemImage;
@@ -269,6 +272,28 @@ private IEnumerator SyringeText()
     textPanel.SetActive(false);
     syringeText.SetActive(false);
 }
+
+    private IEnumerator PetriText()
+    {
+        textPanel.SetActive(true);
+        petriText.SetActive(true);
+
+        yield return new WaitForSeconds(4);
+
+        textPanel.SetActive(false);
+        petriText.SetActive(false);
+    }
+
+    private IEnumerator HistoSlideText()
+    {
+        textPanel.SetActive(true);
+        histoSlideText.SetActive(true);
+
+        yield return new WaitForSeconds(4);
+
+        textPanel.SetActive(false);
+        histoSlideText.SetActive(false);
+    }
 
 
     public void PlaySyringeSequence()
