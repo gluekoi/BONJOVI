@@ -3,57 +3,47 @@ using TMPro;
 
 public class InspectionController : MonoBehaviour
 {
-    public GameObject originalObject;
-    public GameObject inspectionCamera;
-    public GameObject backButton;
+    public GameObject originalGun;
+    public GameObject inspectionGun;
 
     public InspectionRaycast raycastScript;
-    public TMP_Text infoText;
+    public GameObject putDownButton;
 
     private bool inspecting = false;
 
     void Start()
     {
-        originalObject.SetActive(true);
-        inspectionCamera.SetActive(false);
-        backButton.SetActive(false);
-
-        infoText.gameObject.SetActive(false);
-
-        raycastScript.enabled = false;
+        originalGun.SetActive(true);
+        inspectionGun.SetActive(false);
+        putDownButton.SetActive(false);
     }
 
-    public void EnterInspection()
+    public void PickUp()
     {
         if (inspecting) return;
 
         inspecting = true;
 
-        originalObject.SetActive(false);
-        inspectionCamera.SetActive(true);
-        backButton.SetActive(true);
+        originalGun.SetActive(false);
+        inspectionGun.SetActive(true);
 
-        infoText.gameObject.SetActive(false);
+        putDownButton.SetActive(true);
 
         raycastScript.enabled = true;
-
-        Debug.Log("Inspection started");
     }
 
-    public void ExitInspection()
+    public void PutDown()
     {
         if (!inspecting) return;
 
         inspecting = false;
 
+        raycastScript.ResetInspection();
         raycastScript.enabled = false;
 
-        infoText.gameObject.SetActive(false);
+        inspectionGun.SetActive(false);
+        putDownButton.SetActive(false);
 
-        inspectionCamera.SetActive(false);
-        backButton.SetActive(false);
-        originalObject.SetActive(true);
-
-        Debug.Log("Inspection ended");
+        originalGun.SetActive(true);
     }
 }

@@ -1,5 +1,4 @@
 using UnityEngine;
-using System.Collections.Generic;
 using TMPro;
 
 public class InspectionRaycast : MonoBehaviour
@@ -9,43 +8,21 @@ public class InspectionRaycast : MonoBehaviour
     public TMP_Text infoText;
 
     private InspectionTarget currentTarget;
-
-    private class OriginalMaterial
-    {
-        public Material material;
-        public string property;
-        public Color originalColor;
-    }
-
-    private List<OriginalMaterial> originalMaterials =
-        new List<OriginalMaterial>();
+    private Renderer[] highlightedRenderers;
+    private Color[] originalColors;
 
     void Update()
     {
-        if (raycastOrigin == null) return;
-
         Ray ray = new Ray(
             raycastOrigin.position,
             raycastOrigin.forward
         );
 
-        Debug.DrawRay(
-            ray.origin,
-            ray.direction * rayDistance,
-            Color.red
-        );
-
         RaycastHit hit;
-
-        bool hasHit = Physics.Raycast(
-            ray,
-            out hit,
-            rayDistance
-        );
 
         InspectionTarget target = null;
 
-        if (hasHit)
+        if (Physics.Raycast(ray, out hit, rayDistance))
         {
             target = hit.collider.GetComponentInParent<InspectionTarget>();
         }
@@ -69,33 +46,24 @@ public class InspectionRaycast : MonoBehaviour
             }
         }
     }
-
-    void ApplyHighlight(InspectionTarget target)
+void ApplyHighlight(InspectionTarget target)
     {
-        Renderer[] renderers =
+        highlightedRenderers =
             target.GetComponentsInChildren<Renderer>();
 
-        foreach (Renderer rend in renderers)
+        originalColors = new Color[highlightedRenderers.Length];
+
+        for (int i = 0; i < highlightedRenderers.Length; i++)
         {
-            foreach (Material mat in rend.materials)
+            Material mat = highlightedRenderers[i].material;
+
+            string property = mat.HasProperty("_BaseColor")
+                ? "_BaseColor"
+                : "_Color";
+
+            if (mat.HasProperty(property))
             {
-                string property = "";
-
-                if (mat.HasProperty("_BaseColor"))
-                    property = "_BaseColor";
-                else if (mat.HasProperty("_Color"))
-                    property = "_Color";
-
-                if (property == "") continue;
-
-                OriginalMaterial original = new OriginalMaterial();
-
-                original.material = mat;
-                original.property = property;
-                original.originalColor = mat.GetColor(property);
-
-                originalMaterials.Add(original);
-
+                originalColors[i] = mat.GetColor(property);
                 mat.SetColor(property, Color.blue);
             }
         }
@@ -103,28 +71,39 @@ public class InspectionRaycast : MonoBehaviour
 
     void RemoveHighlight()
     {
-        foreach (OriginalMaterial original in originalMaterials)
+        if (highlightedRenderers == null) return;
+
+        for (int i = 0; i < highlightedRenderers.Length; i++)
         {
-            if (original.material != null)
+            if (highlightedRenderers[i] == null) continue;
+
+            Material mat = highlightedRenderers[i].material;
+
+            string property = mat.HasProperty("_BaseColor")
+                ? "_BaseColor"
+                : "_Color";
+
+            if (mat.HasProperty(property))
             {
-                original.material.SetColor(
-                    original.property,
-                    original.originalColor
-                );
+                mat.SetColor(property, originalColors[i]);
             }
         }
 
-        originalMaterials.Clear();
+        highlightedRenderers = null;
+        originalColors = null;
     }
 
-    void OnDisable()
+    public void ResetInspection()
     {
         RemoveHighlight();
         currentTarget = null;
 
         if (infoText != null)
-        {
             infoText.gameObject.SetActive(false);
-        }
+    }
+
+    void OnDisable()
+    {
+        ResetInspection();
     }
 }

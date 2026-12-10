@@ -6,15 +6,9 @@ public class InspectionClick : MonoBehaviour
 
     private void OnMouseDown()
     {
-        Debug.Log("Original object clicked!");
-
         if (controller != null)
         {
-            controller.EnterInspection();
-        }
-        else
-        {
-            Debug.LogError("InspectionController is missing!");
+            controller.PickUp();
         }
     }
 }

@@ -2,5 +2,5 @@ using UnityEngine;
 
 public class InspectionTarget : MonoBehaviour
 {
-    public string information = "28°C";
+    public string information = "29°C";
 }
