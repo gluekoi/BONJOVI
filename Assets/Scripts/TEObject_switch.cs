@@ -5,32 +5,55 @@ public class TEObject_switch : MonoBehaviour
     public GameObject objectToShow;
     public GameObject objectToHide;
     public GameObject backButton;
-    
+
     public TEBlacklightMan blacklightMan;
 
-    
-    private void OnMouseDown()
+    void OnMouseDown()
     {
-    
-        if (blacklightMan != null && !blacklightMan.shakingComplete)
+        if (blacklightMan != null)
         {
-            Debug.Log("Shake the object before picking up the blacklight!");
-            return;
+            if (blacklightMan.shakingComplete == false)
+            {
+                return;
+            }
         }
 
-        objectToHide.SetActive(false);
-        objectToShow.SetActive(true);
-        backButton.SetActive(true);
+        if (objectToHide != null)
+        {
+            objectToHide.SetActive(false);
+        }
 
-        if(blacklightMan != null)
+        if (objectToShow != null)
+        {
+            objectToShow.SetActive(true);
+        }
+
+        if (backButton != null)
+        {
+            backButton.SetActive(true);
+        }
+
+        if (blacklightMan != null)
         {
             blacklightMan.ActivateBlacklight();
-        }  
-    } 
+        }
+    }
+
     public void GoBack()
     {
-        objectToHide.SetActive(true);
-        objectToShow.SetActive(false);
-        backButton.SetActive(false);
+        if (objectToHide != null)
+        {
+            objectToHide.SetActive(true);
+        }
+
+        if (objectToShow != null)
+        {
+            objectToShow.SetActive(false);
+        }
+
+        if (backButton != null)
+        {
+            backButton.SetActive(false);
+        }
     }
 }

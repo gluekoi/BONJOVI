@@ -18,7 +18,6 @@ public class TEPowderDrag : MonoBehaviour
     private int shakeCount = 0;
 
     public GameObject secondDialogueCanvas;
-
     public TEBlacklightMan blacklightMan;
 
     public void EnableDragging()
@@ -26,9 +25,17 @@ public class TEPowderDrag : MonoBehaviour
         canDrag = true;
     }
 
-    private void OnMouseDown()
+    void OnMouseDown()
     {
-        if (!canDrag) return;
+        if (canDrag == false)
+        {
+            return;
+        }
+
+        if (playerCamera == null)
+        {
+            return;
+        }
 
         isDragging = true;
 
@@ -41,9 +48,17 @@ public class TEPowderDrag : MonoBehaviour
         shakeCount = 0;
     }
 
-    private void OnMouseDrag()
+    void OnMouseDrag()
     {
-        if (!canDrag || !isDragging) return;
+        if (canDrag == false || isDragging == false)
+        {
+            return;
+        }
+
+        if (playerCamera == null)
+        {
+            return;
+        }
 
         Ray ray = playerCamera.ScreenPointToRay(Input.mousePosition);
 
@@ -57,12 +72,20 @@ public class TEPowderDrag : MonoBehaviour
 
         if (Mathf.Abs(movement) > shakeThreshold)
         {
-            int currentDirection = movement > 0 ? 1 : -1;
+            int currentDirection = 0;
+
+            if (movement > 0)
+            {
+                currentDirection = 1;
+            }
+            else
+            {
+                currentDirection = -1;
+            }
 
             if (shakeDirection != 0 && currentDirection != shakeDirection)
             {
                 shakeCount++;
-                Debug.Log("Shake count: " + shakeCount);
 
                 if (shakeCount >= requiredShakeCount)
                 {
@@ -76,20 +99,23 @@ public class TEPowderDrag : MonoBehaviour
         }
     }
 
-    private void OnMouseUp()
+    void OnMouseUp()
     {
         isDragging = false;
     }
 
-    private void Disappear()
+    void Disappear()
     {
-        Debug.Log("Object has been shaken enough!");
-
-        if(blacklightMan != null)
+        if (blacklightMan != null)
         {
             blacklightMan.CompleteShaking();
         }
-        secondDialogueCanvas.SetActive(true);
+
+        if (secondDialogueCanvas != null)
+        {
+            secondDialogueCanvas.SetActive(true);
+        }
+
         gameObject.SetActive(false);
     }
 

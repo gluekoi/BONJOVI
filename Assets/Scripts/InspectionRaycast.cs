@@ -13,11 +13,12 @@ public class InspectionRaycast : MonoBehaviour
 
     void Update()
     {
-        Ray ray = new Ray(
-            raycastOrigin.position,
-            raycastOrigin.forward
-        );
+        if (raycastOrigin == null)
+        {
+            return;
+        }
 
+        Ray ray = new Ray(raycastOrigin.position, raycastOrigin.forward);
         RaycastHit hit;
 
         InspectionTarget target = null;
@@ -27,6 +28,7 @@ public class InspectionRaycast : MonoBehaviour
             target = hit.collider.GetComponentInParent<InspectionTarget>();
         }
 
+        // check to look at things
         if (target != currentTarget)
         {
             RemoveHighlight();
@@ -37,29 +39,42 @@ public class InspectionRaycast : MonoBehaviour
             {
                 ApplyHighlight(currentTarget);
 
-                infoText.text = currentTarget.information;
-                infoText.gameObject.SetActive(true);
+                if (infoText != null)
+                {
+                    infoText.text = currentTarget.information;
+                    infoText.gameObject.SetActive(true);
+                }
             }
             else
             {
-                infoText.gameObject.SetActive(false);
+                if (infoText != null)
+                {
+                    infoText.gameObject.SetActive(false);
+                }
             }
         }
     }
-void ApplyHighlight(InspectionTarget target)
-    {
-        highlightedRenderers =
-            target.GetComponentsInChildren<Renderer>();
 
+    void ApplyHighlight(InspectionTarget target)
+    {
+        if (target == null)
+        {
+            return;
+        }
+
+        highlightedRenderers = target.GetComponentsInChildren<Renderer>();
         originalColors = new Color[highlightedRenderers.Length];
 
         for (int i = 0; i < highlightedRenderers.Length; i++)
         {
             Material mat = highlightedRenderers[i].material;
 
-            string property = mat.HasProperty("_BaseColor")
-                ? "_BaseColor"
-                : "_Color";
+            string property = "_Color";
+
+            if (mat.HasProperty("_BaseColor"))
+            {
+                property = "_BaseColor";
+            }
 
             if (mat.HasProperty(property))
             {
@@ -71,21 +86,28 @@ void ApplyHighlight(InspectionTarget target)
 
     void RemoveHighlight()
     {
-        if (highlightedRenderers == null) return;
+        if (highlightedRenderers == null)
+        {
+            return;
+        }
 
         for (int i = 0; i < highlightedRenderers.Length; i++)
         {
-            if (highlightedRenderers[i] == null) continue;
-
-            Material mat = highlightedRenderers[i].material;
-
-            string property = mat.HasProperty("_BaseColor")
-                ? "_BaseColor"
-                : "_Color";
-
-            if (mat.HasProperty(property))
+            if (highlightedRenderers[i] != null)
             {
-                mat.SetColor(property, originalColors[i]);
+                Material mat = highlightedRenderers[i].material;
+
+                string property = "_Color";
+
+                if (mat.HasProperty("_BaseColor"))
+                {
+                    property = "_BaseColor";
+                }
+
+                if (mat.HasProperty(property))
+                {
+                    mat.SetColor(property, originalColors[i]);
+                }
             }
         }
 
@@ -99,7 +121,9 @@ void ApplyHighlight(InspectionTarget target)
         currentTarget = null;
 
         if (infoText != null)
+        {
             infoText.gameObject.SetActive(false);
+        }
     }
 
     void OnDisable()

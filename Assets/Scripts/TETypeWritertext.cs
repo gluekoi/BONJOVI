@@ -3,31 +3,41 @@ using TMPro;
 using System.Collections;
 
 public class TETypeWritertext : MonoBehaviour
-
 {
-   public TMP_Text dialogueText;
-   public string message;
-   public float typingSpeed = 0.05f; // maybe make faster later?
-   private Coroutine m_routine;
+    public TMP_Text dialogueText;
+    public string message;
+    public float typingSpeed = 0.05f;
 
-    private IEnumerator TypeText()
+    private Coroutine typingCoroutine;
+
+    void OnEnable()
     {
-        dialogueText.text = "";
-        foreach (char c in message)
+        if (dialogueText == null)
         {
-            dialogueText.text += c;
-            yield return new WaitForSeconds(typingSpeed);
+            return;
         }
-        m_routine = null;
+
+        if (typingCoroutine != null)
+        {
+            StopCoroutine(typingCoroutine);
+        }
+
+        typingCoroutine = StartCoroutine(TypeText());
     }
 
-  private void OnEnable()
+    IEnumerator TypeText()
     {
-        if (dialogueText == null) return; 
+        dialogueText.text = "";
 
-        if (m_routine != null) StopCoroutine(m_routine);
         
-        m_routine = StartCoroutine(TypeText());
+        foreach (char letter in message)
+        {
+            dialogueText.text += letter;
+
+            yield return new WaitForSeconds(typingSpeed);
+        }
+
+        typingCoroutine = null;
     }
 }
 

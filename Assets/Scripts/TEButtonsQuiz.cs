@@ -5,93 +5,118 @@ using TMPro;
 
 public class TEButtonsQuiz : MonoBehaviour
 {
-
-    
     public Button[] answerButtons;
     public Button confirmButton;
 
-    
     public int correctButtonIndex = 2;
 
-    
     public int attempts = 3;
     public TMP_Text attemptsText;
 
-    
     public GameObject gameOverPanel;
-
-    private int selectedButtonIndex = -1;
-
     public GameObject mapPannel;
-    
+
     public Animator WhereDoor;
 
     public GameObject syringe;
 
-    
+    private int selectedButtonIndex = -1;
+
     void Start()
     {
-        gameOverPanel.SetActive(false);
+        if (gameOverPanel != null)
+        {
+            gameOverPanel.SetActive(false);
+        }
 
         UpdateAttemptsText();
 
         for (int i = 0; i < answerButtons.Length; i++)
         {
-            int index = i;
+            int buttonIndex = i;
 
-            answerButtons[i].onClick.AddListener(() =>
+            if (answerButtons[i] != null)
             {
-                selectedButtonIndex = index;
-            });
+                answerButtons[i].onClick.AddListener(() =>
+                {
+                    selectedButtonIndex = buttonIndex;
+                });
+            }
         }
-        confirmButton.onClick.AddListener(CheckAnswer);
+        if (confirmButton != null)
+        {
+            confirmButton.onClick.AddListener(CheckAnswer);
+        }
     }
 
-    // Update is called once per frame
     void CheckAnswer()
     {
-        
-        
         if (selectedButtonIndex == -1)
         {
             return;
         }
+
+        // Check if the selected answer is correct
         if (selectedButtonIndex == correctButtonIndex)
         {
-            Debug.Log("Correct Answer!");
-            WhereDoor.Play("WhereDoor");
-            mapPannel.SetActive(false);
-            syringe.SetActive(true);
+            if (WhereDoor != null)
+            {
+                WhereDoor.Play("WhereDoor");
+            }
+
+            if (mapPannel != null)
+            {
+                mapPannel.SetActive(false);
+            }
+
+            if (syringe != null)
+            {
+                syringe.SetActive(true);
+            }
         }
-        else 
+        else
         {
+            // Take away one attempt for a wrong answer
             attempts--;
 
             UpdateAttemptsText();
 
-            Debug.Log("Wrong Answer!");
-            
+            // End the quiz if the player runs out of attempts
             if (attempts <= 0)
             {
                 GameOver();
             }
         }
+
         selectedButtonIndex = -1;
     }
 
     void UpdateAttemptsText()
     {
-        attemptsText.text = "Attempts: " + attempts;
+        if (attemptsText != null)
+        {
+            attemptsText.text = "Attempts: " + attempts;
+        }
     }
-    
+
     void GameOver()
     {
-        gameOverPanel.SetActive(true);
-        
+        if (gameOverPanel != null)
+        {
+            gameOverPanel.SetActive(true);
+        }
+
         foreach (Button button in answerButtons)
         {
-            button.interactable = false;
+            if (button != null)
+            {
+                button.interactable = false;
+            }
         }
-        confirmButton.interactable = false;
+
+        if (confirmButton != null)
+        {
+            confirmButton.interactable = false;
+        }
     }
 }

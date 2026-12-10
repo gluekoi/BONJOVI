@@ -11,35 +11,43 @@ public class TEBlacklightMan : MonoBehaviour
 
     private bool blacklightActivated = false;
 
+    // when finished shaking
     public void CompleteShaking()
     {
         shakingComplete = true;
 
-        Debug.Log("Blacklight is now unlocked!");
+        Debug.Log("The blacklight can now be used.");
     }
 
+    // when activates the blacklight
     public void ActivateBlacklight()
     {
-        if (!shakingComplete)
+    
+        if (shakingComplete == false)
         {
-            Debug.Log("You must shake the object first!");
+            Debug.Log("The object needs to be shaken first.");
             return;
         }
 
-        if (blacklightActivated)
+        if (blacklightActivated == true)
+        {
             return;
+        }
 
         blacklightActivated = true;
 
+        // start fingers
         StartCoroutine(RevealFingerprints());
     }
 
+    // Wait before showing the hidden fingers
     private IEnumerator RevealFingerprints()
     {
-        Debug.Log("Blacklight activated. Waiting 5 seconds...");
+        Debug.Log("Waiting for the fingerprints to appear...");
 
         yield return new WaitForSeconds(revealDelay);
 
+        // Go through each finger see if vis
         foreach (TEFingerPrint fingerprint in fingerprints)
         {
             if (fingerprint != null)
@@ -48,6 +56,6 @@ public class TEBlacklightMan : MonoBehaviour
             }
         }
 
-        Debug.Log("Hidden fingerprints revealed!");
+        Debug.Log("All hidden fingerprints have been revealed.");
     }
 }

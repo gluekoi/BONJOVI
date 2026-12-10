@@ -1,5 +1,5 @@
 using UnityEngine;
-using TMPro;
+
 
 public class InspectionController : MonoBehaviour
 {
@@ -9,41 +9,85 @@ public class InspectionController : MonoBehaviour
     public InspectionRaycast raycastScript;
     public GameObject putDownButton;
 
-    private bool inspecting = false;
+    private bool isInspecting = false;
 
     void Start()
     {
-        originalGun.SetActive(true);
-        inspectionGun.SetActive(false);
-        putDownButton.SetActive(false);
+        
+        if (originalGun != null)
+        {
+            originalGun.SetActive(true);
+        }
+
+        if (inspectionGun != null)
+        {
+            inspectionGun.SetActive(false);
+        }
+
+        if (putDownButton != null)
+        {
+            putDownButton.SetActive(false);
+        }
     }
 
     public void PickUp()
     {
-        if (inspecting) return;
+        if (isInspecting == true)
+        {
+            return;
+        }
 
-        inspecting = true;
+        isInspecting = true;
 
-        originalGun.SetActive(false);
-        inspectionGun.SetActive(true);
+        if (originalGun != null)
+        {
+            originalGun.SetActive(false);
+        }
 
-        putDownButton.SetActive(true);
+        if (inspectionGun != null)
+        {
+            inspectionGun.SetActive(true);
+        }
 
-        raycastScript.enabled = true;
+        if (putDownButton != null)
+        {
+            putDownButton.SetActive(true);
+        }
+
+        if (raycastScript != null)
+        {
+            raycastScript.enabled = true;
+        }
     }
 
     public void PutDown()
     {
-        if (!inspecting) return;
+        if (isInspecting == false)
+        {
+            return;
+        }
 
-        inspecting = false;
+        isInspecting = false;
 
-        raycastScript.ResetInspection();
-        raycastScript.enabled = false;
+        if (raycastScript != null)
+        {
+            raycastScript.ResetInspection();
+            raycastScript.enabled = false;
+        }
 
-        inspectionGun.SetActive(false);
-        putDownButton.SetActive(false);
+        if (inspectionGun != null)
+        {
+            inspectionGun.SetActive(false);
+        }
 
-        originalGun.SetActive(true);
+        if (putDownButton != null)
+        {
+            putDownButton.SetActive(false);
+        }
+
+        if (originalGun != null)
+        {
+            originalGun.SetActive(true);
+        }
     }
 }

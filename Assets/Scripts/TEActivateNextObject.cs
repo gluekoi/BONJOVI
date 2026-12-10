@@ -7,7 +7,16 @@ public class TEActivateNextObject : MonoBehaviour
 
     public void ContinueToNextObject()
     {
-        secondDialogueCanvas.SetActive(false);
-        nextObject.SetActive(true);
+        // Hide the current dialogues
+        if (secondDialogueCanvas != null)
+        {
+            secondDialogueCanvas.SetActive(false);
+        }
+
+        // Show the next 
+        if (nextObject != null)
+        {
+            nextObject.SetActive(true);
+        }
     }
 }
